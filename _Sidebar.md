@@ -9,9 +9,8 @@
 ## **Workshop**
 
 1. [[ArcGIS REST API]]
-    * [[Zonnewijzer]]
-    * [[Energieproductie kleinverbruikers]]
-    * [[Grote daken]]
+    * [[Landbouw]]
+    * [[Verkeers Ongevallen]]
     * [[ArcGIS REST API in R]]
 
 1. [[PDOK LocatieServer]]
