@@ -29,8 +29,8 @@ Query parameters:
     returnGeometry:    false
     f:                 pjson	
 ```
-Request:   
-https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson
+Request:
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson)
 
 Tot zo ver niets nieuws onder de zon. Of toch wel?   
 
@@ -64,7 +64,7 @@ Query parameters:
 ```
 
 request:
-https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&returnCountOnly=true&f=pjson
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&returnCountOnly=true&f=pjson](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&returnCountOnly=true&f=pjson)
 
 Er zijn méér dan 500.000 ongevallen geregistreerd! 
 
@@ -97,7 +97,9 @@ Query parameters:
     recordCount:       1000
     f:                 pjson	
 ```
-https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outFields=*&returnGeometry=false&orderByFields=OBJECTID&resultOffset=1000&recordCount=1000
+
+request:
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outFields=*&returnGeometry=false&orderByFields=OBJECTID&resultOffset=1000&recordCount=1000](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outFields=*&returnGeometry=false&orderByFields=OBJECTID&resultOffset=1000&recordCount=1000)
 
 
 :arrow_forward: Voer bovenstaand request uit en vraag de tweede batch van duizend ongevallen in de layer op.
@@ -130,16 +132,21 @@ Query parameters:
                          "outStatisticFieldName":"eerste"}]
     f:                 pjson	
 ```
+request:
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InWe_Prov_OVL_lichtmast/MapServer/0/query?where=1=1&f=pjson&outStatistics=[
+{
+    "statisticType":"max", 
+    "onStatisticField":"hoogte_m", 
+    "outStatisticFieldName":"hoogste"
+},
+{      
+    "statisticType":"min", 
+    "onStatisticField":"hoogte_m", 
+    "outStatisticFieldName":"kleinste"
+}]](https://gisserver.gelderland.nl/services/rest/services/Infra/InWe_Prov_OVL_lichtmast/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{%22statisticType%22:%22max%22,%22onStatisticField%22:%22hoogte_m%22,%22outStatisticFieldName%22:%22hoogste%22},{%22statisticType%22:%22min%22,%22onStatisticField%22:%22hoogte_m%22,%22outStatisticFieldName%22:%22kleinste%22}])
 
-https://gisserver.gelderland.nl/services/rest/services/Infra/InWe_Prov_OVL_lichtmast/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{"statisticType":"max", 
-                         "onStatisticField":"hoogte_m", 
-                         "outStatisticFieldName":"hoogste"},
-                        {"statisticType":"min", 
-                         "onStatisticField":"hoogte_m", 
-                         "outStatisticFieldName":"kleinste"}]
 
 ## Aantal ongevallen per gemeente 
-
 
 Met de parameter `outStatistics` kun je aangeven dat je een telling (`count`) op een bepaald attribuut wilt. `OBJECTID` is een verplicht attribuut. Het is altijd gevuld en daarom geschikt om onze telling op te baseren.    
 
@@ -155,10 +162,11 @@ Query parameters:
     f:                          pjson
 ```	
 request:
-https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{"statisticType":"count",       
-                                 "onStatisticField":"OBJECTID",      
-                                 "outStatisticFieldName":"aantal_ongevallen"}]&groupByFieldsForStatistics=gemeente
-
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[
+{"statisticType":"count",  
+"onStatisticField":"OBJECTID",      
+"outStatisticFieldName":"aantal_ongevallen"}]&groupByFieldsForStatistics=gemeente
+](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{%22statisticType%22:%22count%22,%22onStatisticField%22:%22OBJECTID%22,%22outStatisticFieldName%22:%22aantal_ongevallen%22}]&groupByFieldsForStatistics=gemeente)
 
 :arrow_forward: Bepaal het aantalongevallen per gemeente door bovenstaand request uit te voeren.
 
@@ -204,7 +212,7 @@ Query parameters:
     f:                          geojson
 ```
 request:
-https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&geometryType=esriGeometryPoint&f=geojson&geometry=5.9098, 51.9771&inSR=4326&distance=1000&units=esriSRUnit_Meter
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&geometryType=esriGeometryPoint&f=geojson&geometry=5.9098,51.9771&inSR=4326&distance=1000&units=esriSRUnit_Meter](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&geometryType=esriGeometryPoint&f=geojson&geometry=5.9098,51.9771&inSR=4326&distance=1000&units=esriSRUnit_Meter)
 
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.

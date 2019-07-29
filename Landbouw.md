@@ -57,7 +57,7 @@ Query parameters:
 ```
 
 Het request wordt dan:    
-https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson)
 
 :arrow_forward: Vraag alle gegevens van de emmissie per stal op. 
 
@@ -86,7 +86,7 @@ Query parameters:
     f:                 pjson
 ```
 Request:    
-https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false)
 
 
 :arrow_forward: Vraag de Rav informatie per stal op. 
@@ -108,7 +108,7 @@ Query parameters:
 ```
 
 request: 
-https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=dieraantal > 10000&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=dieraantal > 10000&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=dieraantal%20%3E%2010000&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false)
 
 :arrow_forward: Vraag de stallen op met meer dan 10000 dieren! 
 
@@ -135,7 +135,7 @@ Query parameters:
     f:	               pjson
 ```	
 Request:    
-https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&f=pjson&outFields=gemeente,plaats,dieraantal,ravcode_orig,omschrijving_stalsysteem&returnGeometry=false&orderByFields=dieraantal DESC&resultRecordCount=3
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&f=pjson&outFields=gemeente,plaats,dieraantal,ravcode_orig,omschrijving_stalsysteem&returnGeometry=false&orderByFields=dieraantal DESC&resultRecordCount=3](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&f=pjson&outFields=gemeente,plaats,dieraantal,ravcode_orig,omschrijving_stalsysteem&returnGeometry=false&orderByFields=dieraantal%20DESC&resultRecordCount=3)
 
 
 :arrow_forward: Bepaal de top 3 met de meeste dieren per stal.
@@ -165,7 +165,7 @@ Query parameters:
 ```	
 
 request: 
-https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&f=pjson&outFields=gemeente,plaats,ravcode_orig,dieraantal,fijnstofem_factor,omschrijving_stalsysteem&returnGeometry=false&orderByFields=dieraantal * fijnstofem_factor DESC&resultRecordCount=3
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&f=pjson&outFields=gemeente,plaats,ravcode_orig,dieraantal,fijnstofem_factor,omschrijving_stalsysteem&returnGeometry=false&orderByFields=dieraantal * fijnstofem_factor DESC&resultRecordCount=3](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&f=pjson&outFields=gemeente,plaats,ravcode_orig,dieraantal,fijnstofem_factor,omschrijving_stalsysteem&returnGeometry=false&orderByFields=dieraantal%20*%20fijnstofem_factor%20DESC&resultRecordCount=3)
 
 :arrow_forward: Vraag de 3 stallen met de meeste fijnstof uitstoot op. 
 
@@ -187,16 +187,15 @@ De rav code voor paarden begin met de letter K. We moeten dus in het veld met Ra
 ```	
 
 request:
-https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false&where=ravcode_orig LIKE 'K%'
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false&where=ravcode_orig LIKE 'K%'](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false&where=ravcode_orig%20LIKE%20%27K%%27)
 
 ## Totaal aantal paarden in Gelderland. 
-
 
 ```
     where:              ravcode_orig LIKE 'K%'
     outStatistics:      [{"statisticType":"sum",       
                          "onStatisticField":"dieraantal",      
-                         "outStatisticFieldName":"tot_aantal_pluimvee"}]
+                         "outStatisticFieldName":"tot_aantal_paarden"}]
     f:                  pjson
 ```	
 :arrow_forward: Vraag het totaal aantal paarden in Gelderland op. 
