@@ -208,4 +208,4 @@ https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_e
 In deze oefening hebben we gezien dat het vrij eenvoudig is met de ArcGIS REST API - als je maar weet hoe je het request moet samenstellen.
 
 In de volgende oefening maken we het iets ingewikkelder.
-:arrow_right: Ga door naar [[Lichtmasten]].
+:arrow_right: Ga door naar [[Verkeers Ongevallen]].
