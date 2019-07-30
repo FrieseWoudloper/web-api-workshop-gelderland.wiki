@@ -20,6 +20,7 @@ We hebben nu de request URL achterhaald. Nu de juiste query parameters nog!
 ## Attribuutgegevens in JSON 
 
 Laten we beginnen met een eenvoudig request: Vraag alle attribuutgegevens op in JSON formaat.
+We gebruiken ook de `returnDistinctValues` parameter hier om enkel unieke features output te krijgen. 
 
 Query parameters:    
 
@@ -27,10 +28,11 @@ Query parameters:
     where:             1=1 	
     outFields:         *
     returnGeometry:    false
-    f:                 pjson	
+    f:                 pjson
+    returnDistinctValues: true	
 ```
 Request:
-[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson)
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson&returnDistinctValues=true](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&outFields=*&returnGeometry=false&f=pjson&returnDistinctValues=true)
 
 Tot zo ver niets nieuws onder de zon. Of toch wel?   
 
@@ -43,15 +45,14 @@ Daar zie je staan:
     "exceededTransferLimit": true
 ```
 
-Merk bovendien op dat voor het laatste ongeval in het JSON bestand geldt: `OBJECTID = 943`.
+Merk bovendien op dat voor het laatste ongeval in het JSON bestand geldt: `OBJECTID = 1000`.
 
 
 Wat is er aan de hand?     
-Er is een limiet aan het aantal features dat de ongevallen service per request teruggeeft. In dit geval is dat 943. Het antwoord van de server bevat dus niet alle features in de layer!     
+Er is een limiet aan het aantal features dat de ongevallen service per request teruggeeft. In dit geval is dat 1000. Het antwoord van de server bevat dus niet alle features in de layer!     
 Wat is dan het totaal aantal features in de layer?   
 
 # Totaal aantal ongevallen
-
 
 Met `returnCountOnly=true` vragen we het aantal features op dat voldoet aan de query die we hebben gespecificeerd in ons request. We krijgen dan maar één getal terug, en niet de features zelf.
 
@@ -133,18 +134,7 @@ Query parameters:
     f:                 pjson	
 ```
 request:
-[https://gisserver.gelderland.nl/services/rest/services/Infra/InWe_Prov_OVL_lichtmast/MapServer/0/query?where=1=1&f=pjson&outStatistics=[
-{
-    "statisticType":"max", 
-    "onStatisticField":"hoogte_m", 
-    "outStatisticFieldName":"hoogste"
-},
-{      
-    "statisticType":"min", 
-    "onStatisticField":"hoogte_m", 
-    "outStatisticFieldName":"kleinste"
-}]](https://gisserver.gelderland.nl/services/rest/services/Infra/InWe_Prov_OVL_lichtmast/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{%22statisticType%22:%22max%22,%22onStatisticField%22:%22hoogte_m%22,%22outStatisticFieldName%22:%22hoogste%22},{%22statisticType%22:%22min%22,%22onStatisticField%22:%22hoogte_m%22,%22outStatisticFieldName%22:%22kleinste%22}])
-
+[https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{"statisticType":"max", "onStatisticField":"datum","outStatisticFieldName":"laatste"},{"statisticType":"min", "onStatisticField":"datum", "outStatisticFieldName":"eerste"}]](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{%22statisticType%22:%22max%22,%22onStatisticField%22:%22datum%22,%22outStatisticFieldName%22:%22laatste%22},{%22statisticType%22:%22min%22,%22onStatisticField%22:%22datum%22,%22outStatisticFieldName%22:%22eerste%22}])
 
 ## Aantal ongevallen per gemeente 
 
@@ -163,14 +153,12 @@ Query parameters:
 ```	
 request:
 [https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[
-{"statisticType":"count",  
-"onStatisticField":"OBJECTID",      
-"outStatisticFieldName":"aantal_ongevallen"}]&groupByFieldsForStatistics=gemeente
-](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[{%22statisticType%22:%22count%22,%22onStatisticField%22:%22OBJECTID%22,%22outStatisticFieldName%22:%22aantal_ongevallen%22}]&groupByFieldsForStatistics=gemeente)
+{"statisticType":"count", "onStatisticField":"OBJECTID", "outStatisticFieldName":"aantal_ongevallen"}]&groupByFieldsForStatistics=gemeente 
+](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=%20[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22slachtoffers%22,%22outStatisticFieldName%22:%22aantal_slachtoffers%22}]&groupByFieldsForStatistics=gemeente)
 
 :arrow_forward: Bepaal het aantalongevallen per gemeente door bovenstaand request uit te voeren.
 
-:arrow_forward: Pas het request aan, zodat het  aantal slachtoffers per gemeente ogevraagd wordt.
+:arrow_forward: Pas het request aan, zodat het  aantal slachtoffers per gemeente opgevraagd wordt.
 <!-- 
 
  [{"statisticType":"sum",       
@@ -186,7 +174,7 @@ Het request van de vorige keer kunnen we snel aanpassen om bijvoorbeeld het aant
 
 https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0
 
-:arrow_forward: Pas het request aan zodat je alleen de ongevallen mee telt waarbij dodelijke slachtoffers zijn gevallen. Hint: Dit doe je bij `where` 
+:arrow_forward: Pas het request aan zodat je alleen de ongevallen mee telt waarbij dodelijke slachtoffers zijn gevallen. Hint: Dit doe je door een filter toe te voegen bij `where` 
 
 ## Aantal slachtoffers binnen één kilometer van het Provinciehuis. 
 
@@ -217,5 +205,7 @@ request:
 
 :arrow_forward: Voer bovenstaand request uit en controleer het resultaat op de website http://geojson.io.
 
+
+Tot zover het deel van de workshop over de ArcGIS REST API. Tot nu toe hebben we de API alleen gebruikt voor het opvragen van gegevens en het uitvoeren van eenvoudige analyses. Maar de API kan veel meer. We kunnen ook gegevens wijzigen, meer complexe analyses uitvoeren, locaties geocoderen en beheertaken uitvoeren. Raadpleeg voor meer informatie de [ArcGIS REST API documentatie](https://developers.arcgis.com/documentation/core-concepts/rest-api/).
 
 :arrow_right: Ga door naar het volgende onderdeel van de workshop over de [[PDOK LocatieServer]].
