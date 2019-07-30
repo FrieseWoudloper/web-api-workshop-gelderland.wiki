@@ -7,7 +7,7 @@ Als je hierin kijkt zul je 4 _services_ zien staan.  Hierin kunnen meerdere kaar
 
 Laten we aan de slag gaan met deze gegevens.
 
-In deze oefening gaan we de layer met gegevens over de  emissiepunt stallen  bevragen. In deze layer staan gegevens per stal volgens het Rav (Regeling ammoniak en veehouderij), van Rijswatestaat.
+In deze oefening gaan we de layer met gegevens over de  emissiepunt stallen  bevragen. In deze layer staan gegevens per stal volgens het Rav (Regeling ammoniak en veehouderij), van Rijswaterstaat.
 
 Hierin vinden we de emissiefactoren voor de berekening van de ammoniakemissie van een dierenverblijf, inclusief de emissie van de mest die in het dierenverblijf aanwezig is. 
 
@@ -40,24 +40,27 @@ Met ons eerste request vragen we alle gegevens in de layer op. Alle _features_ m
 
 De geometrie willen we in GeoJSON formaat. GeoJSON is een handig, omdat veel software er standaard ondersteuning voor biedt. Dat scheelt een hoop gedoe met ingewikkelde conversies.
 
-Voor deze bevraging breiden we de request URL uit met drie parameters: `where`, `outFields`, en `f`.
+Voor deze bevraging breiden we de request URL uit met vier parameters: `where`, `outFields`, `geometryPrecision` en `f`.
 
 Met de `where` parameter kunnen we features filteren. De parameter is verplicht. Als we alle features willen, geven we de waarde `1=1` op. 
 
 Attributen selecteren we met de `outFields` parameter. Met een wildcard (`*`) krijgen we alle attributen.
 
-De `f` parameter gebruiken we voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.   
+De `f` parameter gebruiken we voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.
+
+Door de `geometryPrecision` wat omlaag te zetten, bijvoorbeeld op 5, krijgen we een minder groot bestand terug. De default waarde is 15. Dit komt neer op een precisie hoger dan 110 microns! Dit is [behoorlijke overkill](https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude). Het is daarom een goede gewoonte de `geometryPrecision` wat omlaag te schroeven.  
 
 Query parameters:    
 
 ```
     where:                 1=1	
     outFields:             *
-    f:                     geojson	
+    f:                     geojson
+    geometryPrecision      5 
 ```
 
 Het request wordt dan:    
-[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson)
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5)
 
 :arrow_forward: Vraag alle gegevens van de emmissie per stal op. 
 
@@ -66,15 +69,13 @@ Het request wordt dan:
 
 ## Rav code, dieraantallen en emissie factoren per stal
 
-Stel dat we alleen maar een overzicht willen hebben van de emmissie factoren en dieraantallen per stal en helemaal niet geintereseerd zijn in de andere atriubten, ook niet de geometrie. Wat wordt dan het request? 
-
+Stel dat we alleen maar een overzicht willen hebben van de emissie factoren en dieraantallen per stal en helemaal niet geïnteresseerd zijn in de andere attributen, ook niet de geometrie. Wat wordt dan het request? 
 
 We gebruiken de `outFields` parameter om aan te geven in welke attributen we geïnteresseerd zijn. 
 
 In de response op het vorige request kunnen we nagaan welke attributen de layer heeft. We kunnen ook de [beschrijving van de layer](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0) in de services directory raadplegen.
 
-
-Door voor de parameter `returnGeometry` de waarde `false` te specificeren, geven we aan dat we geen geometrie willen. 
+Door voor de parameter `returnGeometry` de waarde `false` te specificeren, geven we aan dat we geen geometrie willen. Ook kunnen we dan de parameter `geometryPrecision` weer weghalen.
 
 Voor de parameter `f` kiezen we in dit geval `json` of `pjson`. In beide gevallen krijg je hetzelfde JSON bestand. `pjson` staat echter voor 'pretty' JSON en is beter leesbaar.
 
@@ -88,7 +89,6 @@ Query parameters:
 Request:    
 [https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false)
 
-
 :arrow_forward: Vraag de Rav informatie per stal op. 
 
 > Zoek ook eens een paar Rav codes op in de lijst van Rijkswaterstaat https://www.infomil.nl/onderwerpen/landbouw/stalsystemen/emissiefactoren-per/
@@ -98,7 +98,6 @@ Request:
 Alle stallen van Gelderland is nog heel veel informatie. Laten we onze vraag eens wat scherper gaan stellen. Welke stallen hebben meer dan 10.000 dieren? 
 We kunnen ons vorige request uitbreiden met het dieraantal dat hoger ligt dan 10.000. 
 
-
 Query parameters:
 ```
     where:             dieraantal > 10000    
@@ -107,7 +106,7 @@ Query parameters:
     f:                 pjson
 ```
 
-request: 
+Request: 
 [https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=dieraantal > 10000&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=dieraantal%20%3E%2010000&outFields=ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false)
 
 :arrow_forward: Vraag de stallen op met meer dan 10000 dieren! 
@@ -119,7 +118,6 @@ request:
 Welke stallen hebben het meeste dieren, en in welke plaats en gemeente staan deze stal. We kunnen dit in twee stappen achterhalen: 
 1. Sorteer de dataset aflopend op dieraantal.
 1. Selecteer alleen de eerste drie rijen.
-
 
 Met de `orderByFields` parameter geven we aan op welk attribuut we willen sorteren. Dat kan oplopend (`ASC`) of aflopend (`DESC`).    
 
@@ -140,6 +138,8 @@ Request:
 
 :arrow_forward: Bepaal de top 3 met de meeste dieren per stal.
 
+:arrow_forward: Pas het request zo aan dat je het gehele adress van de stal kan achterhalen. Tip: Breid de `outFields` uit.  
+
 ## Top 3 meeste uitstoot Ammoniak & Fijnstof.
 
 Het aantal dieren zegt natuurlijk nog niet zo veel. Zoals je ziet hebben de vleeskuikens (Rav code E5.10) veel minder uitstoot in ammoniak per dier dan bijvoorbeeld 1 koe: 
@@ -149,10 +149,9 @@ Het aantal dieren zegt natuurlijk nog niet zo veel. Zoals je ziet hebben de vlee
 | E5.10 | Vleeskuiken overdekte uitloop | 	0,035 | 	0,33 	| 22 |
 | A1.2 |  Melk koe  loopstal | 0,2 	| niet vastgesteld | 	148 |
 
-Laten we de top 3 gaan opvragen van stallen met de meeste fijnstof en meeste ammoniak uitstoot. Dit betekend dat we de dieraantal x de fijnstof uitstoot. Als we naar de service omschrijving kijken dan zien we dat het attribuut `fijnstofem_factor` en `nge_factor` ook beschikbaar zijn. 
+Laten we de top 3 gaan opvragen van stallen met de meeste fijnstof en meeste ammoniak uitstoot. Dit betekend dat we het dieraantal maal de factor van fijnstof uitstoot moeten pakken. Als we naar de service omschrijving kijken dan zien we dat het attribuut `fijnstofem_factor` en `nge_factor` ook beschikbaar zijn. 
 
 Dit worden 2 requests, één voor fijnstof en één voor ammoniak. 
-
 
 Query parameters:    
 ```
@@ -175,9 +174,19 @@ request:
 
 ## Paarden, diercategorie K
 
-Stel je bent aleen geintereseerd in paarden. Hoe vragen we deze gegevens op maar dan alleen voor paarden stallen? 
+Stel je bent alleen geïnteresseerd in paarden. Hoe vragen we deze gegevens op maar dan alleen voor paarden stallen? 
 
-De rav code voor paarden begin met de letter K. We moeten dus in het veld met Rav code de tekst doorzoeken of deze begint met de letter K. 
+De rav code voor paarden begin met de letter K. We moeten dus in het veld met Rav code de tekst doorzoeken of deze begint met de letter K. We gebruiken de `where` parameter om een filter op te zetten. 
+
+Een text doorzoeken of matchen heet een `string function`. 
+
+Als we zouden zeggen: `ravcode_orig = 'K'` dan krijgen we 0 resultaten terug. Omdat de Rav code niet precies alleen de letter 'K' is maar veel langer. Een `=` vergelijking moet precies matchen aan allebeid de kanten van het teken. 
+
+In plaats daarvan kunnen we gebruiken: `ravcode_orig LIKE 'K%'`. Met `LIKE` doen we een gedeeltelijke match en de `%` is een `wildcard`. Na de letter 'K' mag er alles staan: één karakter, honderd karakters of geen karakter. 
+
+Zou je precies Rav codes willen zoeken die 3 karakters lang zijn dan kan je de wildcard: `_` gebruiken. `_` staat voor presies één karakter. De filter wordt dan `racvode_orig LIKE 'K___' `
+
+Query parameters: 
 
 ```
     where:             ravcode_orig LIKE 'K%'
@@ -189,8 +198,20 @@ De rav code voor paarden begin met de letter K. We moeten dus in het veld met Ra
 request:
 [https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false&where=ravcode_orig LIKE 'K%'](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=pjson&returnGeometry=false&where=ravcode_orig%20LIKE%20%27K%%27)
 
+:arrow_forward: Vraag alle stallen op met paarden. 
+
+
 ## Totaal aantal paarden in Gelderland. 
 
+Hoeveel paarden zijn er in totaal in Gelderland? Ook deze vraag kunnen we beantwoorden met één enkel request. Hierbij maken we gebruik van de parameter `outStatistics`.
+
+
+Met de parameter `outStatistics` kun je statistieken opvragen. Per statistiek geven we aan:
+* het type statistiek (bijvoorbeeld `max`, `count` of `sum`), 
+* het attribuut waarvoor de statistiek berekend moet worden en 
+* het attribuut waarin het resultaat van de berekening opgeslagen wordt.
+
+Query parameters:    
 ```
     where:              ravcode_orig LIKE 'K%'
     outStatistics:      [{"statisticType":"sum",       
@@ -203,6 +224,24 @@ request:
 >Het request wordt al best lang en knap ingewikkeld! Als je de bevragingen nog niet in Postman uitvoert, kun je dat vanaf dit punt misschien beter wel doen.
 
 
+## Geometrie in RD New 
+
+Wanneer we `f=geojson` specificeren, wordt geometrie automatisch in het WGS84 (EPSG:4326) coördinatenstelsel geretourneerd. 
+
+We kunnen een ander coördinatenstelsel opgeven met de `outSR` parameter, bijvoorbeeld het [Rijksdriehoekstel](https://nl.wikipedia.org/wiki/Rijksdriehoeksco%C3%B6rdinaten). Als parameterwaarde geven we dan de EPSG-code van het Rijksdriehoekstel op (EPSG:28992).    
+
+Query parameters:    
+```
+    where:             ravcode_orig LIKE 'K%'
+    outSR:             28992
+    returnGeometry:    true
+    f:                 geojson
+    geometryPrecision  5
+```	
+Request:    
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=geojson&returnGeometry=true&where=ravcode_orig LIKE 'K%'&geometryPrecision=4&outSR=28992](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=geojson&returnGeometry=true&where=ravcode_orig%20LIKE%20%27K%%27&geometryPrecision=4&outSR=28992)
+
+:arrow_forward: Vraag de punt locaties van paarden stallen op in  Rijksdriehoekscoördinaten.
 
 In deze oefening hebben we gezien dat het vrij eenvoudig is met de ArcGIS REST API - als je maar weet hoe je het request moet samenstellen.
 
