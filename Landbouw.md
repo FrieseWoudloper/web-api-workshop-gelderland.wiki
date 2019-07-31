@@ -7,7 +7,7 @@ Als je hierin kijkt zul je 4 _services_ zien staan.  Hierin kunnen meerdere kaar
 
 Laten we aan de slag gaan met deze gegevens.
 
-In deze oefening gaan we de layer met gegevens over de  emissiepunt stallen  bevragen. In deze layer staan gegevens per stal volgens het Rav (Regeling ammoniak en veehouderij), van Rijswaterstaat.
+In deze oefening gaan we de layer met gegevens over de  emissiepunt stallen  bevragen. In deze layer staan gegevens per stal volgens het Rav (Regeling ammoniak en veehouderij), van Rijkswaterstaat.
 
 Hierin vinden we de emissiefactoren voor de berekening van de ammoniakemissie van een dierenverblijf, inclusief de emissie van de mest die in het dierenverblijf aanwezig is. 
 
@@ -95,7 +95,7 @@ Request:
 
 ## Heel veel kippen & kuikens!?
 
-Alle stallen van Gelderland is nog heel veel informatie. Laten we onze vraag eens wat scherper gaan stellen. Welke stallen hebben meer dan 10.000 dieren? 
+Alle stallen van Gelderland samen, zijn heel veel features! Laten we onze vraag eens wat scherper gaan stellen. Welke stallen hebben meer dan 10.000 dieren? 
 We kunnen ons vorige request uitbreiden met het dieraantal dat hoger ligt dan 10.000. 
 
 Query parameters:
@@ -115,7 +115,7 @@ Request:
 
 ## Top 3 grootse stallen 
 
-Welke stallen hebben het meeste dieren, en in welke plaats en gemeente staan deze stal. We kunnen dit in twee stappen achterhalen: 
+Welke stallen hebben het meeste dieren, en in welke plaats en gemeente staan deze stallen. We kunnen dit in twee stappen achterhalen: 
 1. Sorteer de dataset aflopend op dieraantal.
 1. Selecteer alleen de eerste drie rijen.
 
