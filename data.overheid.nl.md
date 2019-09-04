@@ -21,9 +21,20 @@ data.overheid.nl maakt ook gebruik van deze URI's voor het identificeren van org
 
 https://data.overheid.nl/data/api/3/action/package_search?q=publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'
 
+Hoeveel datasets van Gelderland?
+https://data.overheid.nl/data/api/3/action/package_search?q=publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'&rows=0
+
+Niet alleen totaal, maar ook per thema enz.
+
 Hoe komen die datasets van Gelderland eigenlijk op data.overheid.nl terecht?    
 Verreweg de meeste datasets zijn geautomatiseerd overgenomen uit het _Nationaal Georegister_ (NGR). Iedere nacht _harvest_ data.overheid.nl namelijk het NGR.     
-Welke datasets komen eigenlijk níet uit het NGR?
+
+Datasets zijn voorzien van tags om het zoeken makkelijker te maken. Je kunt een request doen om alle tags op te halen:
+https://data.overheid.nl/data/api/3/action//tag_list
+
+Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld alleen te zoeken naar datasets met een specifieke tag:
+https://data.overheid.nl/data/api/3/action/package_search?q=publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'+fq='tags:windenergie'
+
 
 
 
