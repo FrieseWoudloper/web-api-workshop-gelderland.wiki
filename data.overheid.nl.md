@@ -16,7 +16,7 @@ https://data.overheid.nl/data/api/3/action/package_show?id=01--bve-adressen-inst
 
 https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
 
-In de _Overheid Web Metadata Standaard_ (OWMS) is voor iedere overheidsorganisatie een URI bepaalt. Met deze _Unique Resource Identifier_ kan een organisatie uniek geïndentificeerd worden, in lijn met de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van alle URI's van provincies.
+De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Met deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is in lijn met de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
 data.overheid.nl maakt ook gebruik van deze URI's voor het identificeren van organisaties. Je hebt zo'n URI bijvoorbeeld nodig, wanneer je alleen de datasets wilt opvragen van de provincie Gelderland:
 
