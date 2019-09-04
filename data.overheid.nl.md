@@ -10,9 +10,8 @@ In het resultaat staan vrij onherkenbare id's. Laten we van de eerste dataset de
 
 https://data.overheid.nl/data/api/3/action/package_show?id=01--bve-adressen-instellingen---ministerie-van-ocw
 
-
-
-
+Hoeveel datasets stelt de provincie Gelderland eigenlijk beschikbaar via data.overheid.nl?     
+Deze vraag is eenvoudig te beantwoorden met behulp van de API. Laten we om te beginnen eens zoeken op trefwoord.
 
 https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
 
