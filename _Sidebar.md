@@ -11,7 +11,6 @@
 1. [[ArcGIS REST API]]
     * [[Landbouw]]
     * [[Verkeers Ongevallen]]
-    * [[ArcGIS REST API in R]]
 
 1. [[PDOK LocatieServer]]
     * [[free]] 
