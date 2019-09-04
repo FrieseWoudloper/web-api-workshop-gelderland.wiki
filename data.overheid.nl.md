@@ -36,6 +36,10 @@ Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld alleen te zoeken n
 https://data.overheid.nl/data/api/3/action/package_search?q=publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'+fq='tags:windenergie'
 
 
+Dit werkt 
+https://data.overheid.nl/data/api/3/action/package_search?facet.field=[%22tags%22]&facet.limit=10&rows=0
+
+
 
 
 
