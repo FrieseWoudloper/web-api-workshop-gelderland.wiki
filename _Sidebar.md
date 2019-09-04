@@ -18,6 +18,8 @@
 
 1. [[PDOK REST API's]]
 
+1. [[CKAN API]]
+   * data.overheid.nl
 
 ## **Handige links**
 
