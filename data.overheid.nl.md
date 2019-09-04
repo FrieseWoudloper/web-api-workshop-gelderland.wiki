@@ -19,16 +19,17 @@ De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisat
 
 data.overheid.nl maakt ook gebruik van deze URI's voor het identificeren van organisaties. Je hebt zo'n URI bijvoorbeeld nodig, wanneer je alleen de datasets wilt opvragen van de provincie Gelderland:
 
-https://data.overheid.nl/data/api/3/action/package_search?q=publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'
+https://data.overheid.nl/data/api/3/action/package_search?q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
 Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld niet alleen op organisatie, maar ook op trefwoord te zoeken:
-https://data.overheid.nl/data/api/3/action/package_search?q=windenergie+publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'
+https://data.overheid.nl/data/api/3/action/package_search?q=windenergie+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
-https://data.overheid.nl/data/api/3/action/package_search?q=authority:'http://standaarden.overheid.nl/owms/terms/Gelderland'+tags:'windenergie'
+https://data.overheid.nl/data/api/3/action/package_search?tags:'windenergie'+q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland'
 
 Hoe komen die datasets van Gelderland eigenlijk op data.overheid.nl terecht?    
 Verreweg de meeste datasets zijn geautomatiseerd overgenomen uit het _Nationaal Georegister_ (NGR). Iedere nacht _harvest_ data.overheid.nl namelijk het NGR.     
 
+https://data.overheid.nl/data/api/3/action/package_search?q=-organization:nationaal-georegister+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
 
 
