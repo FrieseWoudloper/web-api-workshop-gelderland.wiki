@@ -32,12 +32,10 @@ Verreweg de meeste datasets zijn geautomatiseerd overgenomen uit het _Nationaal 
 Datasets zijn voorzien van tags om het zoeken makkelijker te maken. Je kunt een request doen om alle tags op te halen:
 https://data.overheid.nl/data/api/3/action//tag_list
 
-Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld alleen te zoeken naar datasets met een specifieke tag:
-https://data.overheid.nl/data/api/3/action/package_search?q=publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'+fq='tags:windenergie'
+Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld niet alleen op organisatie, maar ook op trefwoord te zoeken:
+https://data.overheid.nl/data/api/3/action/package_search?q=windenergie+publisher:'http://standaarden.overheid.nl/owms/terms/Gelderland'
 
 
-Dit werkt 
-https://data.overheid.nl/data/api/3/action/package_search?facet.field=[%22tags%22]&facet.limit=10&rows=0
 
 
 
