@@ -23,7 +23,7 @@
 
 ## **Handige links**
 
-* [ArcGIS services directory](https://geoservices.zuid-holland.nl/arcgis/rest/services)
+* [ArcGIS services directory](https://gisserver.gelderland.nl/services/rest/services/)
 * [ArcGIS REST API documentatie](https://developers.arcgis.com/documentation/core-concepts/rest-api/)
 * [LocatieServer documentatie](https://www.pdok.nl/restful-api?articleid=1984305)
 * [LocatieServer op GitHub](https://github.com/PDOK/locatieserver)
