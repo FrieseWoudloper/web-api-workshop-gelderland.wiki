@@ -5,7 +5,8 @@
 In deze workshop gaan we oefenen met de volgende API's: 
 * de ArcGIS REST API,
 * PDOK LocatieServer,
-* Dataloket API.
+* PDOK REST API's
+* CKAN API van data.overheid.nl en dataplatform 
 
 Deze API's worden binnen de provincie Gelderland gebruikt voor het opvragen, analyseren en presenteren van informatie. 
 
