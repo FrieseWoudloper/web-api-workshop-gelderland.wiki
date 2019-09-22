@@ -105,6 +105,8 @@ Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NG
 
 :arrow_forward: Hoeveel datasets publiceert Gelderland in het NGR? Raadpleeg voor het antwoord [deze link](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/search?facet.q=orgName%2FProvincie%2520Gelderland&resultType=details&sortBy=relevance&fast=index&_content_type=json&from=1&to=50).
 
+Het aantal datasets in het NGR is lager dan dat op data.overheid.nl. Dat is niet vreemd. Het is namelijk ook mogelijk om via de beheermodule van data.overheid.nl handmatig metadata in te voeren. Dat is handig voor niet-geografische datasets. Gelderland doet dat bijvoorbeeld voor de dataset [Statistisch Zakboek Gelderland Economie & Arbeidsmarkt](https://data.overheid.nl/data/dataset/statistisch-zakboek-gelderland-economie-arbeidsmarkt).
+
 Action:
 ```
    package_search
