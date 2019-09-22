@@ -9,7 +9,7 @@ Laten we om te beginnen een lijst opvragen met datasets in het portaal. CKAN hee
 
 Action:    
 ```
-    packages_list
+    package_list
 ```
 
 Query parameter:    
