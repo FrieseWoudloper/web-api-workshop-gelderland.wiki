@@ -1,8 +1,16 @@
 data.overheid.nl is het open data portaal van de Nederlandse overheid. Het portaal bevat metadata van datasets van ministeries, provincies, gemeenten en andere overheidsorganisaties. Je kunt deze metadata doorzoeken en bekijken via de website, maar het kan óók met behulp van de API. 
 
-De basis URL van de API voor de requests in deze workshop is:  https://data.overheid.nl/data/api/3/action
+De basis URL van de API voor de requests in deze workshop is:  
+```
+    https://data.overheid.nl/data/api/3/action
+```
 
 Laten we om te beginnen een lijst opvragen met datasets in het portaal. CKAN heeft het over _packages_ in plaats van datasets. Het opvragen van een lijst met datasets doe je met `packages_list`. Onderstaand request retourneert de unieke id's van de eerste 10 datasets in het portaal.
+
+Action:    
+```
+    packages_list
+```
 
 Query parameter:    
 ```
@@ -14,7 +22,12 @@ Het request wordt dan:
 
 :arrow_forward: Vraag een lijst met de eerste 10 datasets van data.overheid.nl op. 
 
-In het resultaat staan vrij onherkenbare id's. Laten we van de eerste dataset de volledige metadata opvragen met `package_show`:
+In het resultaat staan vrij onherkenbare id's. Laten we van de eerste dataset de volledige metadata opvragen:
+
+Action:
+```
+   package_show
+```
 
 Query parameter:    
 ```
