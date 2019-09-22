@@ -19,6 +19,8 @@
 1. [[CKAN API]]
    * [[data.overheid.nl]]
 
+1. [[NotuBiz API]]
+
 ## **Handige links**
 
 * [ArcGIS services directory](https://gisserver.gelderland.nl/services/rest/services/)
