@@ -24,7 +24,7 @@ Een voorbeeld is de Commissie Ruimtelijke Ordening, Landelijk gebied en Wonen (R
 
 https://api.notubiz.nl/organisations/1769/gremia/6300?format=json
 
-Waarom is de NotuBiz API nou handig?
+Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
 
 Maar de API maakt meer mogelijk.     
