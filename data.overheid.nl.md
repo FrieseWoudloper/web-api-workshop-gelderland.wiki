@@ -103,6 +103,8 @@ Hoe komen de datasets van Gelderland eigenlijk op data.overheid.nl terecht?
    
 Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NGR). Dit proces is geautomatiseerd en heet 'harvesten'. data.overheid.nl harvest iedere nacht datasets uit het NGR. Alleen de metadata die voldoet aan de kwaliteitscriteria van data.overheid.nl, wordt gekopieerd.
 
+:arrow_forward: Hoeveel datasets publiceert Gelderland in het NGR? Raadpleeg voor het antwoord [deze link](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/search?facet.q=orgName%2FProvincie%2520Gelderland&resultType=details&sortBy=relevance&fast=index&_content_type=json&from=1&to=50).
+
 Action:
 ```
    package_search
