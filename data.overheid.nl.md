@@ -52,10 +52,8 @@ Query parameter:
     q=Gelderland
 ```
 
-Request:
-```
+Request:    
 https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
-```
 
 De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Met deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is in lijn met de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
