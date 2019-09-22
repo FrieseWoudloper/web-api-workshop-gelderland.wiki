@@ -16,6 +16,6 @@ Iedere organisatie heeft een uniek identificatienummer. 1769 het identificatienu
 
 https://api.notubiz.nl/organisations/1769?format=json
 
-De gremia van Gedeputeerde Staten waarvoor NotuBiz is ingericht, vraag je op via:
+De gremia van Gedeputeerde Staten van Gelderland waarvoor NotuBiz is ingericht, vraag je op via:
 
 https://api.notubiz.nl/organisations/1769/gremia?format=json
