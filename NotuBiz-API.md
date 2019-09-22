@@ -33,13 +33,13 @@ Endpoint:
 
 Query parameters:
 ```
-  organisation_id=1769
-  gremia_ids[]=6300
-  date_from=2019-01-01 00:00:00
-  date_to=2019-04-01 00:00:00
-  format=json
-  version=1.10.8
-  page=1  
+    organisation_id=1769
+    gremia_ids[]=6300
+    date_from=2019-01-01 00:00:00
+    date_to=2019-04-01 00:00:00
+    format=json
+    version=1.10.8
+    page=1  
 ```
 
 Het request wordt dan:     
