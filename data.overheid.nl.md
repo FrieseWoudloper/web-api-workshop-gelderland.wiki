@@ -129,7 +129,7 @@ Het toevoegen van een dataset gaat via de API doe je met de action `package_crea
 
 Daarnaast heb je een authenticatiesleutel nodig. Die kun je aanvragen bij [KOOP](https://data.overheid.nl/ondersteuning/algemeen/contact). De authenticatiesleutel moet je meegeven in de header van je request. 
 
-Informatie over de dataset, bijvoorbeeld titel, thema en licentie, voeg je toe aan de body van het request. 
+Informatie over de dataset, bijvoorbeeld titel en licentie, voeg je toe aan de body van het request. 
 
 Het toevoegen van datasets via de CKAN API is vooral handig wanneer je een eigen open data portaal hebt waaraan je regelmatig nieuwe datasets toevoegt. Als je wilt dat die datasets ook vindbaar zijn via data.overheid.nl, maar je het geen zin in dubbel werk, gebruik dan de API. De provincies Utrecht, Fryslân en Zuid-Holland publiceren maken hier bijvoorbeeld gebruik voor de datasets die zij via [Dataplatform](https://www.dataplatform.nl/organisaties-2018) publiceren.
 
