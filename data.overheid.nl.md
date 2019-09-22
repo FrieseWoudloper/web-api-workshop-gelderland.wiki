@@ -107,6 +107,9 @@ Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NG
 
 Het aantal datasets in het NGR is lager dan dat op data.overheid.nl. Dat is niet vreemd. Het is namelijk ook mogelijk om via de beheermodule van data.overheid.nl handmatig metadata in te voeren. Dat is handig voor niet-geografische datasets. Gelderland doet dat bijvoorbeeld voor het [Statistisch Zakboek Gelderland Economie & Arbeidsmarkt](https://data.overheid.nl/data/dataset/statistisch-zakboek-gelderland-economie-arbeidsmarkt).
 
+Welke datasets van de provincie Gelderland op data.overheid.nl staan níet in het NGR?    
+Door `-organization:nationaal-georegister` toe te voegen aan de query parameter, sluit je datasets uit het NGR uit.
+
 Action:
 ```
    package_search
@@ -114,7 +117,7 @@ Action:
 
 Query parameter:    
 ```
-    q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland-organization:nationaal-georegister
+    q=-organization:nationaal-georegister+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 ```
 
 Request:     
