@@ -131,7 +131,9 @@ Daarnaast heb je een authenticatiesleutel nodig. Die kun je aanvragen bij [KOOP]
 
 Informatie over de dataset, bijvoorbeeld titel en licentie, voeg je toe aan de body van het request. 
 
-Het toevoegen van datasets via de CKAN API is vooral handig wanneer je een eigen open data portaal hebt waaraan je regelmatig nieuwe datasets toevoegt. Als je wilt dat die datasets ook vindbaar zijn via data.overheid.nl, maar je het geen zin in dubbel werk, gebruik dan de API. De provincies Utrecht, Fryslân en Zuid-Holland publiceren maken hier bijvoorbeeld gebruik voor de datasets die zij via [Dataplatform](https://www.dataplatform.nl/organisaties-2018) publiceren.
+Het toevoegen van datasets via de CKAN API is vooral handig wanneer je een eigen open data portaal hebt waaraan je regelmatig nieuwe datasets toevoegt. Als je wilt dat die datasets ook vindbaar zijn via data.overheid.nl, maar je het geen zin in dubbel werk, gebruik dan de API. De provincies Utrecht, Fryslân en Zuid-Holland publiceren maken hier bijvoorbeeld gebruik voor de datasets die zij via [Dataplatform](https://www.dataplatform.nl/organisaties-2018) publiceren. 
+
+Een ander voordeel is, dat je niet alleen metadata, maar ook de brondata kunt uploaden naar data.overheid.nl, bijvoorbeeld een CSV-bestand. Dit wordt dan gehost door data.overheid.nl. 
 
 Meer informatie over het toevoegen van datasets via de API:
 * [Creëren en bijwerken van een dataset op data.overheid.nl](https://ckanext-dcatdonl.readthedocs.io/en/latest/usage-creationandupdating.html)
