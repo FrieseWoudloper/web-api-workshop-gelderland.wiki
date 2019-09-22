@@ -1,4 +1,4 @@
-data.overheid.nl is het open data portaal van de Nederlandse overheid. Het portaal bevat metadata van datasets van ministeries, provincies, gemeenten en andere overheidsorganisaties. Je kunt deze metadata doorzoeken en bekijken via de website, maar het kan óók met behulp van de API. (Onder de motorkap maakt de website ook gebruik van de API.)
+data.overheid.nl is het open data portaal van de Nederlandse overheid. Het portaal bevat metadata van datasets van ministeries, provincies, gemeenten en andere overheidsorganisaties. Je kunt deze metadata doorzoeken en bekijken via de website, maar het kan óók met behulp van de API. 
 
 De API is te raadplegen via:  https://data.overheid.nl/data/api/
 
