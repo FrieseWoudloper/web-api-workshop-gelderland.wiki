@@ -47,6 +47,8 @@ Het request wordt dan:
 
 In het resultaat van het request kun je zien dat er twee commissievergaderingen waren in die periode, op 16 januari en 13 februari. De id's van de vergaderingen zijn 452286 en 452289. Met deze id's kun je aanvullende informatie opvragen.
 
+![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-01.png)
+
 Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
 
