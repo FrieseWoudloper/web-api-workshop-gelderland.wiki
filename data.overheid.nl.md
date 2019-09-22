@@ -59,7 +59,7 @@ https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
 
 :arrow_forward: Wie heeft deze datasets gepubliceerd? Zijn ze allemaal afkomstig van de provincie Gelderland? Om deze vraag te beantwoorden kun je de inhoud van `facet_publisher` in de response bekijken.
 
-![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/donl-01.png)
+![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/donl-01.png)
 
 De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is overeenkomstig de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
