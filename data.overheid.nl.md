@@ -61,7 +61,7 @@ https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/donl-01.png)
 
-Hoe vraag je alléén de datasets op die gepubliceerd zijn door de provincie Gelderland? Daarvoor zoek je op de URI van de provincie.
+Hoe vraag je alléén de datasets op die gepubliceerd zijn door de provincie Gelderland? 
 
 De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is overeenkomstig de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
