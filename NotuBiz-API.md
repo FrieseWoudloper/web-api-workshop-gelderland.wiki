@@ -24,9 +24,26 @@ Een voorbeeld is de Commissie Ruimtelijke Ordening, Landelijk gebied en Wonen (R
 
 https://api.notubiz.nl/organisations/1769/gremia/6300?format=json
 
-Het volgende request geeft een overzicht van alle gebeurtenissen in de maand september terug:
+Onderstaand request retourneert een overzicht van alle bijeenkomsten van de commissie RWL in het eerste kwartaal van 2019. Voor het overzicht spitsen we het request eerst even op:
 
-[https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-09-01 00:00:00&date_to=2019-10-01 00:00:00&format=json&version=1.10.8&page=1](https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-09-01%2000:00:00&date_to=2019-10-01%2000:00:00&format=json&version=1.10.8&page=1)
+Endpoint:
+```
+    https://api.notubiz.nl/events
+```
+
+Query parameters:
+```
+  organisation_id=1769
+  gremia_ids[]=6300
+  date_from=2019-01-01 00:00:00
+  date_to=2019-04-01 00:00:00
+  format=json
+  version=1.10.8
+  page=1  
+```
+
+Het request wordt dan:     
+[https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-01-01 00:00:00&date_to=2019-04-01 00:00:00&format=json&version=1.10.8&page=1](https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-01-01%2000:00:00&date_to=2019-04-01%2000:00:00&format=json&version=1.10.8&page=1)
 
 Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
