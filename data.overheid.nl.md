@@ -103,7 +103,7 @@ Hoe komen de datasets van Gelderland eigenlijk op data.overheid.nl terecht?
    
 Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NGR). Dit proces is geautomatiseerd en heet 'harvesten'. data.overheid.nl harvest iedere nacht datasets uit het NGR. Alleen de metadata die voldoet aan de kwaliteitscriteria van data.overheid.nl, wordt gekopieerd.
 
-:arrow_forward: Hoeveel datasets publiceert Gelderland in het NGR? Raadpleeg voor het antwoord [deze link](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/search?facet.q=orgName%2FProvincie%2520Gelderland&resultType=details&sortBy=relevance&fast=index&_content_type=json&from=1&to=50).
+:arrow_forward: Hoeveel datasets publiceert Gelderland in het NGR? Raadpleeg voor het antwoord [deze link](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/search?facet.q=orgName%2FProvincie%2520Gelderland&resultType=details&sortBy=relevance&fast=index&_content_type=json&from=1&to=50).     
 :arrow_forward: Controleer of de dataset [Verkeer- Intensiteit vrachtverkeer, Provincie Gelderland](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/d4b36ce4-c208-489e-828a-72d465d97dfe) ook vindbaar is via [data.overheid.nl](http://data.overheid.nl) Wat is hier aan de hand?
 
 Het aantal datasets in het NGR is lager dan dat op data.overheid.nl. Dat is niet vreemd. Het is namelijk ook mogelijk om via de beheerpagina's van data.overheid.nl handmatig metadata in te voeren. Dat is handig voor niet-geografische datasets. Gelderland doet dat bijvoorbeeld voor het [Statistisch Zakboek Gelderland Economie & Arbeidsmarkt](https://data.overheid.nl/data/dataset/statistisch-zakboek-gelderland-economie-arbeidsmarkt).
