@@ -30,6 +30,8 @@ In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte m
 Maar de API maakt meer mogelijk.     
 Zo kun je de API gebruiken om documenten te selecteren en analyseren. Met machine learning (text mining) kun je op zoek gaan naar patronen in de teksten. Dit kan interessante, nieuwe inzichten opleveren.
 
+Met de API is het ook heel eenvoudig (en relatief goedkoop) om mee te doen met [Open Stateninformatie](https://zoek.openstateninformatie.nl/#/). Open Stateninformatie is een initiatief van de provincies Flevoland, Limburg, Noord-Holland, Utrecht en Zuid-Holland samen met Open State Foundation. Via de website en API van Open Stateninformatie kunnen geïnteresseerden snel en eenvoudig stateninformatie van meerdere provincies doorzoeken.
+
 
 
 
