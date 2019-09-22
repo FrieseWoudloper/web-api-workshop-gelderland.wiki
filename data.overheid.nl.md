@@ -141,7 +141,7 @@ Meer informatie over het toevoegen van datasets via de API:
 * [Creëren en bijwerken van een dataset op data.overheid.nl](https://ckanext-dcatdonl.readthedocs.io/en/latest/usage-creationandupdating.html)
 * [Postman collectie met voorbeeldrequests](https://www.getpostman.com/collections/c54a66d658d1dec274bb)
 * [CKAN API documentatie](https://docs.ckan.org)
-* Handig voor testen: [demo.ckan.org](https://demo.ckan.org/)
+* Handig om POST requests uit te proberen: [demo.ckan.org](https://demo.ckan.org/)
 
 
 
