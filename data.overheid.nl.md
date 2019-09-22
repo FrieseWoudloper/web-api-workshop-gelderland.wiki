@@ -55,6 +55,8 @@ Query parameter:
 Request:    
 https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
 
+:arrow_forward: Voer het request uit. Zoek naar het eerste voorkomen van de `count` in de response. In de waarde van deze key staat het aantal datasets waarin het trefwoord Gelderland voorkomt in de metadata.
+
 De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Met deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is in lijn met de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
 data.overheid.nl maakt ook gebruik van deze URI's voor het identificeren van organisaties. Je hebt zo'n URI bijvoorbeeld nodig, wanneer je alleen de datasets wilt opvragen van de provincie Gelderland:
