@@ -20,7 +20,7 @@ De gremia van de Staten van Gelderland waarvoor NotuBiz is ingericht, vraag je o
 
 https://api.notubiz.nl/organisations/1769/gremia?format=json
 
-Een voorbeeld is de Commissie Ruimtelijke Ordening, Landelijk gebied en Wonen (RLW). In het resultaat van het vorige request kun je zien dat voor deze commissie `id=6300` heeft. Dat kun je ook verifiëren met het volgende request:
+Een voorbeeld is de Commissie Ruimtelijke Ordening, Landelijk gebied en Wonen (RLW). In het resultaat van het vorige request kun je zien dat deze commissie `id=6300` heeft. Dat kun je ook verifiëren met het volgende request:
 
 https://api.notubiz.nl/organisations/1769/gremia/6300?format=json
 
