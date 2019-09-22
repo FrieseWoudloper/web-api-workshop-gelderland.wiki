@@ -21,7 +21,7 @@ Query parameters:
     id:          01--bve-adressen-instellingen---ministerie-van-ocw
 ```
 
-Het request wordt dan:
+Het request wordt dan:    
 https://data.overheid.nl/data/api/3/action/package_show?id=01--bve-adressen-instellingen---ministerie-van-ocw
 
 :arrow_forward: Voer bovenstaand request uit en scroll in de response naar beneden. De laatste key in de JSON file is `notes`. Bekijk de waarde daarvan. Welke gegevens bevat deze dataset?
