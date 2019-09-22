@@ -59,10 +59,23 @@ https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
 
 :arrow_forward: Wie heeft deze datasets gepubliceerd? Zijn ze allemaal afkomstig van de provincie Gelderland? Om deze vraag te beantwoorden kun je de inhoud van `facet_publisher` in de response bekijken.
 
+![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/donl-01.png)
+
 De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is overeenkomstig de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
-data.overheid.nl maakt ook gebruik van deze URI's voor het identificeren van organisaties. Je hebt zo'n URI bijvoorbeeld nodig, wanneer je alleen de datasets wilt opvragen van de provincie Gelderland:
+data.overheid.nl maakt ook gebruik van deze URI's voor het identificeren van organisaties. Je hebt zo'n URI bijvoorbeeld nodig, wanneer je alleen de datasets wilt opvragen afkomstig van de provincie Gelderland.
 
+Action:
+```
+   package_search
+```
+
+Query parameter:    
+```
+    q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
+```
+
+Request:       
 https://data.overheid.nl/data/api/3/action/package_search?q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
 Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld niet alleen op organisatie, maar ook op trefwoord te zoeken:
