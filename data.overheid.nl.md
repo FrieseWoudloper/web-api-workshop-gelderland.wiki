@@ -97,12 +97,24 @@ Query parameter:
 Request:    
 https://data.overheid.nl/data/api/3/action/package_search?q=windenergie+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
-https://data.overheid.nl/data/api/3/action/package_search?tags:'windenergie'+q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland'
+:arrow_forward: Hoeveel datasets publiceert Gelderland die te maken hebben met windenergie?
 
-Hoe komen die datasets van Gelderland eigenlijk op data.overheid.nl terecht?    
-Verreweg de meeste datasets zijn geautomatiseerd overgenomen uit het _Nationaal Georegister_ (NGR). Iedere nacht _harvest_ data.overheid.nl namelijk het NGR.     
+Hoe komen de datasets van Gelderland eigenlijk op data.overheid.nl terecht? 
+   
+Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NGR). Dit proces is geautomatiseerd en heet 'harvesten'. data.overheid.nl harvest iedere nacht datasets uit het NGR. Alleen de metadata die voldoet aan de kwaliteitscriteria van data.overheid.nl, wordt gekopieerd.
 
-https://data.overheid.nl/data/api/3/action/package_search?q=-organization:nationaal-georegister+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
+Action:
+```
+   package_search
+```
+
+Query parameter:    
+```
+    q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland-organization:nationaal-georegister
+```
+
+Request:
+https://data.overheid.nl/data/api/3/action/package_search?q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland-organization:nationaal-georegister
 
 
 
