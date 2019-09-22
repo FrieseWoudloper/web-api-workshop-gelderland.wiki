@@ -45,6 +45,8 @@ Query parameters:
 Het request wordt dan:     
 [https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-01-01 00:00:00&date_to=2019-04-01 00:00:00&format=json&version=1.10.8&page=1](https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-01-01%2000:00:00&date_to=2019-04-01%2000:00:00&format=json&version=1.10.8&page=1)
 
+In het resultaat van het request kun je zien dat er twee commissievergaderingen waren in die periode. De id's van de vergaderingen zijn 452286 en 452289. Met deze id's kun je aanvullende informatie opvragen.
+
 Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
 
