@@ -131,6 +131,12 @@ Daarnaast heb je een authenticatiesleutel nodig. Die kun je aanvragen bij [KOOP]
 
 Informatie over de dataset, bijvoorbeeld titel, thema en licentie,  geef je mee in de body van het request. 
 
+Meer informatie over het toevoegen van datasets via de API:
+* [Creëren en bijwerken van een dataset op data.overheid.nl](https://ckanext-dcatdonl.readthedocs.io/en/latest/usage-creationandupdating.html)
+* [Postman collectie met voorbeeldrequests voor data.overheid.nl](https://www.getpostman.com/collections/c54a66d658d1dec274bb)
+* [CKAN API documentatie](https://docs.ckan.org)
+
+
 
 
 
