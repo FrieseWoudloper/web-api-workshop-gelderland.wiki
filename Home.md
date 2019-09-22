@@ -4,9 +4,8 @@
 
 In deze workshop gaan we oefenen met de volgende API's: 
 * de ArcGIS REST API,
-* PDOK LocatieServer,
-* PDOK REST API's
-* CKAN API van data.overheid.nl en dataplatform 
+* PDOK LocatieServer
+* CKAN API van data.overheid.nl  
 
 Deze API's worden binnen de provincie Gelderland gebruikt voor het opvragen, analyseren en presenteren van informatie. 
 
@@ -21,9 +20,7 @@ Een computer met:
 
 Als je wat meer wilt experimenteren en ook de wat moeilijkere oefeningen wilt doen:
 
-* de Postman app of Chrome extensie,
-* een gebruikersnaam en wachtwoord om in te loggen op het netwerk van de provincie Gelderland,
-* verbinding met het bekabelde of wifi netwerk van Gelderland.
+* de Postman app of Postman Chrome extensie.
 
 ## Hoe werkt deze workshop?
 
