@@ -6,9 +6,11 @@ Het endpoint voor onze requests is: https://api.notubiz.nl
 
 Met het volgende request vraag je alle overheidsorganisaties op die gebruik maken van de NotuBiz API:
 
-https://api.notubiz.nl/organisations?format=json
+https://api.notubiz.nl/organisations
 
-Default krijg je het resultaat in XML, maar dat is slecht leesbaar. Met de query-parameter `format=json` geeft de API het resultaat in JSON terug.
+Default krijg je het resultaat in XML, maar dat is slecht leesbaar. Met de query-parameter `format=json` geeft de API het resultaat in JSON terug:
+
+https://api.notubiz.nl/organisations?format=json
 
 Iedere organisatie heeft een uniek identificatienummer. 1769 het identificatienummer van de provincie Gelderland. De gegevens van Gelderland vraag je op met het volgende request:
 
