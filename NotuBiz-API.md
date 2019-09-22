@@ -53,7 +53,8 @@ Meer informatie over de commissievergadering op 13 februari vraag je op met dit 
 
 https://api.notubiz.nl/events/meetings/452289?format=json&version=1.10.8
 
-In het antwoord op het request kun je de agendapunten terugvinden, bijvoorbeeld de Subsidie handhaving en toezicht in natuurgebieden (PS2019-36).
+In het antwoord op het request kun je de agendapunten terugvinden, bijvoorbeeld de Subsidie handhaving en toezicht in natuurgebieden (PS2019-36). De links waar je de documenten die bij het agendapunt horen kunt downloaden, zijn ook opgenomen in het antwoord.
+
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-02.png)
 
 Waarom is de NotuBiz API nou handig?     
