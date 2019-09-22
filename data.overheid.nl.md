@@ -80,7 +80,18 @@ Query parameter:
 Request:       
 https://data.overheid.nl/data/api/3/action/package_search?q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
-Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld niet alleen op organisatie, maar ook op trefwoord te zoeken:
+Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld op organisati én op trefwoord te zoeken:
+Action:
+```
+   package_search
+```
+
+Query parameter:    
+```
+    q=windenergie+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
+```
+
+Request:    
 https://data.overheid.nl/data/api/3/action/package_search?q=windenergie+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
 https://data.overheid.nl/data/api/3/action/package_search?tags:'windenergie'+q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland'
