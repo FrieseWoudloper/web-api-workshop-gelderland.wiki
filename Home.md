@@ -1,4 +1,4 @@
-# Workshop Web API's voor beginners
+# Workshop Web API's voor dummies en die hards
 
 ## Korte opzet van de workshop
 
