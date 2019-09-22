@@ -80,6 +80,8 @@ Query parameter:
 Request:       
 https://data.overheid.nl/data/api/3/action/package_search?q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
+:arrow_forward: Voer bovenstaand request uit en bepaal het aantal datasets door opnieuw naar de waarde van `count` in de response te kijken.
+
 Nu kun je de zoekopdracht verder uitbreiden door bijvoorbeeld op organisati én op trefwoord te zoeken:
 Action:
 ```
