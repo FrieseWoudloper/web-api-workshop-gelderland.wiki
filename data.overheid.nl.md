@@ -4,7 +4,7 @@ De basis URL van de API voor de requests in deze workshop is:  https://data.over
 
 Laten we om te beginnen een lijst opvragen met datasets in het portaal. CKAN heeft het over _packages_ in plaats van datasets. Het opvragen van een lijst met datasets doe je met `packages_list`. Onderstaand request retourneert de unieke id's van de eerste 10 datasets in het portaal.
 
-Query parameters:    
+Query parameter:    
 ```
     limit:          10	
 ```
@@ -16,7 +16,7 @@ Het request wordt dan:
 
 In het resultaat staan vrij onherkenbare id's. Laten we van de eerste dataset de volledige metadata opvragen met `package_show`:
 
-Query parameters:    
+Query parameter:    
 ```
     id:          01--bve-adressen-instellingen---ministerie-van-ocw
 ```
