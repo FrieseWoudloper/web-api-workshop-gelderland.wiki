@@ -14,7 +14,7 @@ Action:
 
 Query parameter:    
 ```
-    limit:          10	
+    limit=10	
 ```
 
 Het request wordt dan:    
@@ -31,7 +31,7 @@ Action:
 
 Query parameter:    
 ```
-    id:          01--bve-adressen-instellingen---ministerie-van-ocw
+    id=01--bve-adressen-instellingen---ministerie-van-ocw
 ```
 
 Het request wordt dan:    
@@ -42,7 +42,20 @@ https://data.overheid.nl/data/api/3/action/package_show?id=01--bve-adressen-inst
 Hoeveel datasets stelt de provincie Gelderland eigenlijk beschikbaar via data.overheid.nl?     
 Deze vraag is eenvoudig te beantwoorden met behulp van de API. Laten we om te beginnen eens zoeken op trefwoord.
 
+Action:
+```
+   package_search
+```
+
+Query parameter:    
+```
+    q=Gelderland
+```
+
+Request:
+```
 https://data.overheid.nl/data/api/3/action/package_search?q=Gelderland
+```
 
 De _Overheid Web Metadata Standaard_ (OWMS) bevat voor iedere overheidsorganisatie een URI. Met deze _Unique Resource Identifier_ is uniek voor iedere organisatie. Dit is in lijn met de principes van linked data. [Hier](http://standaarden.overheid.nl/owms/terms/Provincie.html) vind je een overzicht van de URI's van alle provincies.
 
