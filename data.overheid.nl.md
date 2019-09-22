@@ -121,7 +121,7 @@ Query parameter:
 ```
 
 Request:     
-https://data.overheid.nl/data/api/3/action/package_search?q=publisher:http://standaarden.overheid.nl/owms/terms/Gelderland-organization:nationaal-georegister
+https://data.overheid.nl/data/api/3/action/package_search?q=-organization:nationaal-georegister+publisher:http://standaarden.overheid.nl/owms/terms/Gelderland
 
 
 
