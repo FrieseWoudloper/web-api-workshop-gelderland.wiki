@@ -105,7 +105,7 @@ Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NG
 
 :arrow_forward: Hoeveel datasets publiceert Gelderland in het NGR? Raadpleeg voor het antwoord [deze link](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/search?facet.q=orgName%2FProvincie%2520Gelderland&resultType=details&sortBy=relevance&fast=index&_content_type=json&from=1&to=50).
 
-Het aantal datasets in het NGR is lager dan dat op data.overheid.nl. Dat is niet vreemd. Het is namelijk ook mogelijk om via de beheermodule van data.overheid.nl handmatig metadata in te voeren. Dat is handig voor niet-geografische datasets. Gelderland doet dat bijvoorbeeld voor het [Statistisch Zakboek Gelderland Economie & Arbeidsmarkt](https://data.overheid.nl/data/dataset/statistisch-zakboek-gelderland-economie-arbeidsmarkt).
+Het aantal datasets in het NGR is lager dan dat op data.overheid.nl. Dat is niet vreemd. Het is namelijk ook mogelijk om via de beheerpagina's van data.overheid.nl handmatig metadata in te voeren. Dat is handig voor niet-geografische datasets. Gelderland doet dat bijvoorbeeld voor het [Statistisch Zakboek Gelderland Economie & Arbeidsmarkt](https://data.overheid.nl/data/dataset/statistisch-zakboek-gelderland-economie-arbeidsmarkt).
 
 Welke datasets van de provincie Gelderland op data.overheid.nl staan níet in het NGR?    
 Door `-organization:"nationaal-georegister"` toe te voegen aan de query parameter, sluit je datasets uit het NGR uit.
@@ -122,6 +122,18 @@ Query parameter:
 
 Request:     
 [https://data.overheid.nl/data/api/3/action/package_search?q=publisher:"http://standaarden.overheid.nl/owms/terms/Gelderland"-organization:"nationaal-georegister"](https://data.overheid.nl/data/api/3/action/package_search?q=publisher:"http://standaarden.overheid.nl/owms/terms/Gelderland"-organization:"nationaal-georegister")
+
+Je kunt dus datasets publiceren op data.overheid via het NGR en handmatig via de beheerpagina's van data.overheid.nl. Maar er is ook nog een derde manier: via de CKAN API.
+
+Het toevoegen van een dataset gaat via de API doe je met de action `package_create`. Tot nu toe hebben we alleen `GET` requests gedaan. Daarmee kun je gegevens opvragen. Maar voor het toevoegen moet je een `POST` request doen.
+
+Daarnaast heb je een authenticatiesleutel nodig. Die kun je aanvragen bij [KOOP](https://data.overheid.nl/ondersteuning/algemeen/contact). De authenticatiesleutel moet je meegeven in de header van je request. 
+
+Informatie over de dataset, bijvoorbeeld titel, thema en licentie,  geef je mee in de body van het request. 
+
+
+
+
 
 
 
