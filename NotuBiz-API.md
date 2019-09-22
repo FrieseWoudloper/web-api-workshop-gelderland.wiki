@@ -8,6 +8,12 @@ Met het volgende request vraag je alle overheidsorganisaties op die gebruik make
 
 https://api.notubiz.nl/organisations?format=json
 
+Default krijg je het resultaat in XML, maar dat is slecht leesbaar. Met de query-parameter `format=json` geeft de API het resultaat in JSON terug.
+
 Iedere organisatie heeft een uniek identificatienummer. 1769 het identificatienummer van de provincie Gelderland. De gegevens van Gelderland vraag je op met het volgende request:
 
 https://api.notubiz.nl/organisations/1769?format=json
+
+De gremia van Gedeputeerde Staten waarvoor NotuBiz is ingericht, vraag je op via:
+
+https://api.notubiz.nl/organisations/1769/gremia?format=json
