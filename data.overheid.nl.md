@@ -105,7 +105,7 @@ Verreweg de meeste datasets zijn overgenomen uit het _Nationaal Georegister_ (NG
 
 :arrow_forward: Hoeveel datasets publiceert Gelderland in het NGR? Raadpleeg voor het antwoord [deze link](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/search?facet.q=orgName%2FProvincie%2520Gelderland&resultType=details&sortBy=relevance&fast=index&_content_type=json&from=1&to=50).     
 :arrow_forward: Controleer of de dataset [Verkeer- Intensiteit vrachtverkeer, Provincie Gelderland](http://www.nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/d4b36ce4-c208-489e-828a-72d465d97dfe?tab=generall) ook vindbaar is via [data.overheid.nl](http://data.overheid.nl) Wat is hier aan de hand? 
-> In de metadata zie je dat het brontype gelijk is aan 'series'. Dit is volgens data.overheid.nl geen toegestane waarde. Vandaar dat de dataset niet overgenomen wordt. Het is de enige dataset van Gelderland met dit brontype. Wellicht is het beter om brontype aan te passen naar 'Dataset'.
+> In de metadata zie je dat het brontype gelijk is aan 'series'. Dit is volgens data.overheid.nl geen toegestane waarde. Vandaar dat de dataset niet overgenomen wordt. Het is de enige dataset van Gelderland met dit brontype. Wellicht is het beter om de waarde te veranderen in 'Dataset'.
    
 > Op GitHub vind je een ruwe, eerste versie van een [FME workspace voor het vergelijken van NGR en data.overheid.nl](https://github.com/FrieseWoudloper/FME_workspaces/tree/master/vergelijking_ngr_donl). De workspace maakt ook gebruik van de CKAN API.
 
