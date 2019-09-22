@@ -7,7 +7,7 @@ Laten we om te beginnen een lijst opvragen met datasets in het portaal. CKAN hee
 Query parameters:    
 
 ```
-    limit:                 10	
+    limit:          10	
 ```
 
 Het request wordt dan:    
