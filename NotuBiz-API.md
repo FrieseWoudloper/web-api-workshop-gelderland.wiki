@@ -61,8 +61,9 @@ In het antwoord op het request kun je de agendapunten terugvinden, bijvoorbeeld 
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-02.png)
 
-:arrow_forward: Wanneer was de laatste vergadering van de commissie BOC in 2019?     
+:arrow_forward: Wanneer was de laatste vergadering van de commissie BOC in 2019? Zijn er na die datum helemaal geen commissievergaderingen geweest?    
 :arrow_forward: Wat stond er op die dag op de agenda?
+:arrow_forward: Wat is de downloadlink voor het document dat hoort bij het agendapunt over de verlaging maximumsnelheid ingebracht door de Partij van de Dieren?
 
 Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
