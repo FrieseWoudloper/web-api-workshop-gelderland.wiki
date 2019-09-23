@@ -16,7 +16,7 @@ Meer infomatie over Rav:
 * https://zoek.officielebekendmakingen.nl/stcrt-2017-69963.html
 * https://www.infomil.nl/onderwerpen/landbouw/stalsystemen/emissiefactoren-per/
 
-In de [Lb_Veehouderij_emissiepunt](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer) mapsevice zit maar 1 layer met de layer ID: 0.
+In de [Lb_Veehouderij_emissiepunt](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer) mapsevice zit maar één layer met de layer ID: 0.
 
 :arrow_forward: Verifieer het ID en vind de naam van de layer, door de URL van Lb_Veehouderij_emissiepunt MapServer te openen. 
 
