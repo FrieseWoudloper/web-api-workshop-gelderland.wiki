@@ -7,7 +7,7 @@ Als je hierin kijkt zul je 4 _services_ zien staan.  Hierin kunnen meerdere kaar
 
 Laten we aan de slag gaan met deze gegevens.
 
-In deze oefening gaan we de layer met gegevens over de  emissiepunt stallen  bevragen. In deze layer staan gegevens per stal volgens het Rav (Regeling ammoniak en veehouderij), van Rijkswaterstaat.
+In deze oefening gaan we de layer met gegevens over de  emissiepunt stallen  bevragen. In deze layer staan gegevens per stal volgens het Rav (Regeling ammoniak en veehouderij) van Rijkswaterstaat.
 
 Hierin vinden we de emissiefactoren voor de berekening van de ammoniakemissie van een dierenverblijf, inclusief de emissie van de mest die in het dierenverblijf aanwezig is. 
 
