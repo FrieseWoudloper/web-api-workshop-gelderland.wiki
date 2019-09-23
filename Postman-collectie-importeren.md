@@ -10,4 +10,4 @@ Importeer de collectie snel en eenvoudig door te klikken op onderstaande knop:
 
 # Collectie importeren in Postman Chrome extensie
 Browse in Chrome naar `chrome://apps` en open de Postman Chrome extensie.    
-Klik vervolgens op deze link: https://www.getpostman.com/collections/72b27942624d611382e9.     
+Klik vervolgens op deze link: https://www.getpostman.com/collections/dc7bfe104eddeb6cf3f3.     
