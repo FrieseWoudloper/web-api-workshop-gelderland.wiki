@@ -22,6 +22,8 @@ De gremia van de Staten van Gelderland waarvoor NotuBiz is ingericht, vraag je o
 
 https://api.notubiz.nl/organisations/1769/gremia?format=json
 
+:arrow_forward: Voor welke commissie wordt de afkorting BOC gebruikt? Wat is het id van deze commissie?
+
 Een voorbeeld is de Commissie Ruimtelijke Ordening, Landelijk gebied en Wonen (RLW). In het resultaat van het vorige request kun je zien dat deze commissie `id=6300` heeft. Dat kun je ook verifiëren met het volgende request:
 
 https://api.notubiz.nl/organisations/1769/gremia/6300?format=json
@@ -58,6 +60,9 @@ https://api.notubiz.nl/events/meetings/452289?format=json&version=1.10.8
 In het antwoord op het request kun je de agendapunten terugvinden, bijvoorbeeld de _Subsidie handhaving en toezicht in natuurgebieden (PS2019-36)_. De downloadlinks van de documenten die bij het agendapunt horen, zijn ook opgenomen in het antwoord. De eerder genoemde subsidieregeling kun je bijvoorbeeld downloaden via https://api.notubiz.nl/document/7256893/2.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-02.png)
+
+:arrow_forward: Wanneer was de laatste vergadering van de commissie BOC in 2019?
+:arrow_forward: 
 
 Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
