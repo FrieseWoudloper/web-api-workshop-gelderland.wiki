@@ -246,6 +246,9 @@ Request:
 
 :arrow_forward: Vraag de punt locaties van paarden stallen op in  Rijksdriehoekscoördinaten.
 
+Ten eerste werkt het resultaat van de query niet in Geojson.io. Hij toont de resultaat boven de Noordpool. Ik weet niet of dit een beperking is van Geojson.io. 
+Ten tweede tonen de query params een geometryprecision van 5 terwijl de query zelf een precision van 4 heeft.
+
 In deze oefening hebben we gezien dat het vrij eenvoudig is met de ArcGIS REST API - als je maar weet hoe je het request moet samenstellen.
 
 In de volgende oefening maken we het iets ingewikkelder.
