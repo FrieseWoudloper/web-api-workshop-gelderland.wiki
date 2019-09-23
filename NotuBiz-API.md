@@ -68,8 +68,7 @@ In het antwoord op het request kun je de agendapunten terugvinden, bijvoorbeeld 
 Waarom is de NotuBiz API nou handig?     
 In de eerste plaats zorgt de API er voor dat de leverancier op een efficiënte manier dezelfde informatie en functionaliteit kan ontsluiten op verschillende platforms. De Stateninformatie is bijvoorbeeld niet alleen op de website, maar ook op via [apps](https://apps.apple.com/nl/developer/notubiz/id406316929) op de tablet en telefoon te raadplegen. Deze verschillende front end applicaties maken gebruik van dezelfde gegevens en services. Die zijn maar één keer ontwikkeld en worden maar één keer onderhouden.
 
-Maar de API maakt meer mogelijk.     
-Zo kun je de API gebruiken om documenten te selecteren en analyseren. Met machine learning (text mining) kun je op zoek gaan naar patronen in de teksten. Dit kan interessante, nieuwe inzichten opleveren.
+Maar de API maakt meer mogelijk. Zo kun je de API gebruiken om documenten te selecteren en analyseren. Met machine learning (text mining) kun je op zoek gaan naar patronen in de teksten. Dit kan interessante, nieuwe inzichten opleveren.
 
 Met de API is het ook heel eenvoudig (en relatief goedkoop) om mee te doen met [Open Stateninformatie](https://zoek.openstateninformatie.nl/#/). Open Stateninformatie is een initiatief van de provincies Flevoland, Limburg, Noord-Holland, Utrecht en Zuid-Holland samen met Open State Foundation. Via de website en API van Open Stateninformatie kunnen geïnteresseerden snel en eenvoudig stateninformatie van meerdere provincies doorzoeken. Omdat de provincie Gelderland haar Stateninformatie beschikbaar stelt via de NotuBiz API is aansluiten een fluitje van een cent. Open Stateninformatie heeft al een standaardkoppeling met deze API.
 
