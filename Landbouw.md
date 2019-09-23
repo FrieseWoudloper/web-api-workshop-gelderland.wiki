@@ -67,7 +67,7 @@ Het request wordt dan:
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
 <div class="text-purple mb-2">
-De patroon die je altijd zal zien terugkeren is dat wanneer je eenmaal in de layer zit die jij wilt zien, dat het query aan het einde van de link altijd dezelfde elementen bevat. Dit verloopt altijd in een structuur van query?where= gevolgd door jouw eerste parameter en dan gevolgd door: "&voorbeeld=abc&example=123" enz.
+De patroon die je altijd zal zien terugkeren is dat wanneer je eenmaal in de layer zit die jij wilt zien, dat het query aan het einde van de link altijd dezelfde elementen bevat. Dit verloopt altijd in een structuur van "query?where=" gevolgd door jouw eerste parameter en dan gevolgd door: "&voorbeeld=abc&example=123" enz. @@
 </div>
 
 ## Rav code, dieraantallen en emissie factoren per stal
@@ -171,7 +171,7 @@ request:
 
 :arrow_forward: Vraag de 3 stallen met de meeste fijnstof uitstoot op. 
 
-:arrow_forward: Verander nu zelf het request om de top 3 met de meeste ammoniak uitstoot op te vragen. 
+:arrow_forward: Verander nu zelf het request om de top 3 met de meeste ammoniak uitstoot op te vragen. Deze request werkt niet als ik fijnstofem_factor vervang met ammoniak_factor of ammoniakem_factor! @@
 
 > Zie je het verschil in diersoort? 
 
@@ -224,7 +224,7 @@ Query parameters:
 ```	
 :arrow_forward: Vraag het totaal aantal paarden in Gelderland op. 
 
->Het request wordt al best lang en knap ingewikkeld! Als je de bevragingen nog niet in Postman uitvoert, kun je dat vanaf dit punt misschien beter wel doen.
+>Het request wordt al best lang en knap ingewikkeld! Als je de bevragingen nog niet in Postman uitvoert, kun je dat vanaf dit punt misschien beter wel doen. Deze query bevat iets wat nog niet eerder behandeld is en vraagt vervolgens aan de gebruiker om zonder voorbeeld het zelf te doen (als je niet in Postman zit). Hier had ik veel moeite mee! @@
 
 
 ## Geometrie in RD New 
