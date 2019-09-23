@@ -26,7 +26,7 @@ Een voorbeeld is de Commissie Ruimtelijke Ordening, Landelijk gebied en Wonen (R
 
 https://api.notubiz.nl/organisations/1769/gremia/6300?format=json
 
-Onderstaand request retourneert een overzicht van alle bijeenkomsten van de commissie RWL in het eerste kwartaal van 2019. Omdat het al knap ingewikkeld wordt, spitsen we het request eerst even op:
+Onderstaand request retourneert een overzicht van alle bijeenkomsten van de commissie RWL in het eerste kwartaal van 2019. Omdat het al knap ingewikkeld wordt, splitsen we het request eerst even op:
 
 Endpoint:
 ```
