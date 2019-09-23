@@ -12,6 +12,8 @@ Default krijg je het resultaat in XML, maar dat is slecht leesbaar. Met de query
 
 https://api.notubiz.nl/organisations?format=json
 
+:arrow_forward: Voer bovenstaand request uit. Hoeveel provincies maken er gebruik van NotuBiz software als we afgaan op het resultaat dat de API teruggeeft?
+
 Iedere organisatie heeft een uniek identificatienummer (id). 1769 het id van de provincie Gelderland. De gegevens van Gelderland vraag je op met het volgende request:
 
 https://api.notubiz.nl/organisations/1769?format=json
