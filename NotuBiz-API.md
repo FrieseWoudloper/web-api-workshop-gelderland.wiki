@@ -1,6 +1,4 @@
-De provincie Gelderland maakt voor het beschikbaar stellen van [Stateninformatie](https://stateninformatie.gelderland.nl) gebruik van software van NotuBiz.
-
-Onderdeel hiervan is de NotuBiz API. Hiermee gaan we in dit deel van de workshop oefenen.
+De provincie Gelderland maakt voor het beschikbaar stellen van [Stateninformatie](https://stateninformatie.gelderland.nl) gebruik van software van NotuBiz. Onderdeel hiervan is de NotuBiz API. Hiermee gaan we in dit deel van de workshop oefenen.
 
 Het endpoint voor onze requests is: https://api.notubiz.nl
 
