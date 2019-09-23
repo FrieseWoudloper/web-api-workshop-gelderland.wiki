@@ -66,7 +66,7 @@ Het request wordt dan:
 
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
-<div class="text-purple">
+<div class="text-purple mb-2">
 De patroon die je altijd zal zien terugkeren is dat wanneer je eenmaal in de layer zit die jij wilt zien, dat het query aan het einde van de link altijd dezelfde elementen bevat. Dit verloopt altijd in een structuur van query?where= gevolgd door jouw eerste parameter en dan gevolgd door: "&voorbeeld=abc&example=123" enz.
 </div>
 
