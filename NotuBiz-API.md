@@ -62,7 +62,7 @@ In het antwoord op het request kun je de agendapunten terugvinden, bijvoorbeeld 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-02.png)
 
 :arrow_forward: Wanneer was de laatste vergadering van de commissie BOC in 2019? Zijn er na die datum helemaal geen commissievergaderingen geweest?    
-:arrow_forward: Wat stond er op die dag op de agenda?
+:arrow_forward: Wat stond er op die dag op de agenda?     
 :arrow_forward: Wat is de downloadlink voor het document dat hoort bij het agendapunt over de verlaging maximumsnelheid ingebracht door de Partij van de Dieren?
 
 Waarom is de NotuBiz API nou handig?     
