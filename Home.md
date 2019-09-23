@@ -3,9 +3,10 @@
 ## Korte opzet van de workshop
 
 In deze workshop gaan we oefenen met de volgende API's: 
-* de ArcGIS REST API,
+* de ArcGIS REST API
 * PDOK LocatieServer
 * CKAN API van data.overheid.nl  
+* NotuBiz API
 
 Deze API's worden binnen de provincie Gelderland gebruikt voor het opvragen, analyseren en presenteren van informatie. 
 
