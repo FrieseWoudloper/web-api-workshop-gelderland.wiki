@@ -204,7 +204,7 @@ request:
 :arrow_forward: Vraag alle stallen op met paarden. 
 
 
-## Totaal aantal paarden in Gelderland. 
+## Totaal aantal paarden in Gelderland 
 
 Hoeveel paarden zijn er in totaal in Gelderland? Ook deze vraag kunnen we beantwoorden met één enkel request. Hierbij maken we gebruik van de parameter `outStatistics`.
 
@@ -224,8 +224,7 @@ Query parameters:
 ```	
 :arrow_forward: Vraag het totaal aantal paarden in Gelderland op. 
 
->Het request wordt al best lang en knap ingewikkeld! Als je de bevragingen nog niet in Postman uitvoert, kun je dat vanaf dit punt misschien beter wel doen. Deze query bevat iets wat nog niet eerder behandeld is en vraagt vervolgens aan de gebruiker om zonder voorbeeld het zelf te doen (als je niet in Postman zit). Hier had ik veel moeite mee! @@
-
+>Het request wordt al best lang en knap ingewikkeld! Als je de bevragingen nog niet in Postman uitvoert, kun je dat vanaf dit punt misschien beter wel doen. 
 
 ## Geometrie in RD New 
 
