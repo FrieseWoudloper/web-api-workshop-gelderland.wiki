@@ -64,11 +64,11 @@ Het request wordt dan:
 
 :arrow_forward: Vraag alle gegevens van de emmissie per stal op. 
 
+> Het resultaat is een groot JSON-bestand, dus het kan even duren voordat het in je browser of Postman verschijnt.
+
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
-<div class="text-purple mb-2">
-De patroon die je altijd zal zien terugkeren is dat wanneer je eenmaal in de layer zit die jij wilt zien, dat het query aan het einde van de link altijd dezelfde elementen bevat. Dit verloopt altijd in een structuur van "query?where=" gevolgd door jouw eerste parameter en dan gevolgd door: "&voorbeeld=abc&example=123" enz. @@
-</div>
+> De URL van een request heeft een vaste structuur: de URL van de service uitgebreid met het layer id en de operation (meestal query), dan een vraagteken gevolgd door de query parameters met hun waarden. Wanneer er meerdere query parameters zijn, worden ze gescheiden door een ampersand (&).
 
 ## Rav code, dieraantallen en emissie factoren per stal
 
