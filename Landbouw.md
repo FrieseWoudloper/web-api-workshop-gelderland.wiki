@@ -224,7 +224,7 @@ Query parameters:
 ```	
 
 Request:
-(https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=ravcode_orig LIKE 'K%'&outStatistics=[{"statisticType":"sum","onStatisticField":"dieraantal","outStatisticFieldName":"tot_aantal_paarden"}]&f=pjson)[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=ravcode_orig%20LIKE%20%27K%%27&outStatistics=[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22dieraantal%22,%22outStatisticFieldName%22:%22tot_aantal_paarden%22}]&f=pjson] 
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=ravcode_orig LIKE 'K%'&outStatistics=[{"statisticType":"sum","onStatisticField":"dieraantal","outStatisticFieldName":"tot_aantal_paarden"}]&f=pjson](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=ravcode_orig%20LIKE%20%27K%%27&outStatistics=[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22dieraantal%22,%22outStatisticFieldName%22:%22tot_aantal_paarden%22}]&f=pjson) 
 
 :arrow_forward: Vraag het totaal aantal paarden in Gelderland op. 
 
