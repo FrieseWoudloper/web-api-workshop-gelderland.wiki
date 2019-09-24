@@ -109,7 +109,7 @@ request:
 
 :arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat kun je hieruit afleiden?
 
-`exceededTransferLimit=true` betekent dat we nog niet bij de laatste feature zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste feature op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert. @@ Dit tekst klopt niet. Als er 514404 features in totaal zijn dan moet resultOffset op 513404 staan.
+`exceededTransferLimit=true` betekent dat we nog niet bij de laatste feature zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=514000` de laatste feature op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert. 
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle features op te halen die voldoen aan de query.
 
