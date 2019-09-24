@@ -177,7 +177,7 @@ request:
 
 ## Paarden, diercategorie K
 
-Stel je bent alleen geïnteresseerd in paarden. Hoe vragen we deze gegevens op maar dan alleen voor paarden stallen? 
+Stel je bent alleen geïnteresseerd in paarden. Hoe vragen we deze gegevens op maar dan alleen voor paardenstallen? 
 
 De rav code voor paarden begin met de letter K. We moeten dus in het veld met Rav code de tekst doorzoeken of deze begint met de letter K. We gebruiken de `where` parameter om een filter op te zetten. 
 
