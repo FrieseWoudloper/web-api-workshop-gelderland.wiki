@@ -204,7 +204,7 @@ Request:
 
 LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonplaats wordt bedoeld.
 
-:arrow_forward: Probeer nu zelf de woonplaatscode en coördinaten van Gelderlandplein 1 in Den Haag op te vragen uit de BAG. @@ Idem Dit hele gedeelte moet query en al bijgewerkt worden, inclusief de Postman request. De zin zou ik hetzelfde houden alleen ipv Den haag zet je dan Eindhoven neer en vervang je oude query in Postman met dit: https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=straatnaam="Gelderlandplein" AND huis_nlt=1&fl=weergavenaam, type, woonplaatscode, centroide_ll&bron=bag
+:arrow_forward: Probeer nu zelf de woonplaatscode en coördinaten van Zuid-Hollandplein 1 in Den Haag op te vragen uit de BAG. 
 
 ## Zoeken naar objecten in de buurt
 
