@@ -62,13 +62,13 @@ Query parameters:
 Het request wordt dan:    
 [https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5)
 
+> De URL van een request heeft een vaste structuur: de URL van de service uitgebreid met het layer id en de operation (meestal query), dan een vraagteken gevolgd door de query parameters met hun waarden. Wanneer er meerdere query parameters zijn, worden ze gescheiden door een ampersand (&).
+
 :arrow_forward: Vraag alle gegevens van de emmissie per stal op. 
 
 > Het resultaat is een groot JSON-bestand, dus het kan even duren voordat het in je browser of Postman verschijnt.
 
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
-
-> De URL van een request heeft een vaste structuur: de URL van de service uitgebreid met het layer id en de operation (meestal query), dan een vraagteken gevolgd door de query parameters met hun waarden. Wanneer er meerdere query parameters zijn, worden ze gescheiden door een ampersand (&).
 
 ## Rav code, dieraantallen en emissie factoren per stal
 
