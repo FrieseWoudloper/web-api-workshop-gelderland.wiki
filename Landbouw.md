@@ -171,7 +171,7 @@ request:
 
 :arrow_forward: Vraag de 3 stallen met de meeste fijnstof uitstoot op. 
 
-:arrow_forward: Verander nu zelf het request om de top 3 met de meeste ammoniak uitstoot op te vragen. Deze request werkt niet als ik fijnstofem_factor vervang met ammoniak_factor of ammoniakem_factor! @@
+:arrow_forward: Verander nu zelf het request om de top 3 met de meeste ammoniak uitstoot op te vragen. 
 
 > Zie je het verschil in diersoort? 
 
