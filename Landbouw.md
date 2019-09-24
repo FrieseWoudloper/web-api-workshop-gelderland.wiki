@@ -183,7 +183,7 @@ De Rav code voor paarden begin met de letter K. We moeten dus in het veld met Ra
 
 Een tekst doorzoeken of matchen heet een `string function`. 
 
-Als we zouden zeggen: `ravcode_orig = 'K'` dan krijgen we 0 resultaten terug. Omdat de Rav code niet precies alleen de letter 'K' is maar veel langer. Een `=` vergelijking moet precies matchen aan allebeid de kanten van het teken. 
+Als we zouden zeggen: `ravcode_orig = 'K'` dan krijgen we 0 resultaten terug. Omdat de Rav code niet precies alleen de letter 'K' is, maar veel langer. Een `=` vergelijking moet precies matchen aan allebeide kanten van het teken. 
 
 In plaats daarvan kunnen we gebruiken: `ravcode_orig LIKE 'K%'`. Met `LIKE` doen we een gedeeltelijke match en de `%` is een `wildcard`. Na de letter 'K' mag er alles staan: één karakter, honderd karakters of geen karakter. 
 
