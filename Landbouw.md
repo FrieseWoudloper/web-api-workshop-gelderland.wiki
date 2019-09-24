@@ -70,9 +70,9 @@ Het request wordt dan:
 
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
-## Rav code, dieraantallen en emissie factoren per stal
+## Rav code, dieraantallen en emissiefactoren per stal
 
-Stel dat we alleen maar een overzicht willen hebben van de emissie factoren en dieraantallen per stal en helemaal niet geïnteresseerd zijn in de andere attributen, ook niet de geometrie. Wat wordt dan het request? 
+Stel dat we alleen maar een overzicht willen hebben van de emissiefactoren en dieraantallen per stal en helemaal niet geïnteresseerd zijn in de andere attributen, ook niet de geometrie. Wat wordt dan het request? 
 
 We gebruiken de `outFields` parameter om aan te geven in welke attributen we geïnteresseerd zijn. 
 
