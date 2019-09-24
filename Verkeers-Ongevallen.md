@@ -6,7 +6,7 @@ De service waar informatie over de ongevallen te vinden is staat in https://giss
 
 > Zie je dat we nu in een ander deel van de services directory zitten?
 
-:arrow_forward: Zoek in de service beschrijving naar de service InVkMo_Ongevallen_Archief en noteer welke laag ID er beschikbaar is. 
+:arrow_forward: Zoek in de service beschrijving naar de service InVkMo_Ongevallen_Archief en noteer welke laag ID het is. 
 
 
 We willen alleen maar gegevens opvragen, niets wijzigen. Vandaar dat we voor `operation` opnieuw de waarde `query` kiezen.
