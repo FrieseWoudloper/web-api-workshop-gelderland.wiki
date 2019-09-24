@@ -23,7 +23,7 @@ Om het iets overzichtelijker te maken, beperken we het aantal attributen in de u
 Query parameters:
 ``` 
     q:     Sint Jansstraat 4 Groningen
-    fl:    weergavenaam, type'
+    fl:    weergavenaam, type
     rows:  5
 ```
 
