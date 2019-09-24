@@ -143,7 +143,7 @@ Request:
 
 :arrow_forward: Pas het request zo aan dat je het gehele adres van de stal kan achterhalen. Tip: Breid de `outFields` uit.  
 
-## Top 3 meeste uitstoot Ammoniak & Fijnstof.
+## Top 3 meeste uitstoot ammoniak & fijnstof
 
 Het aantal dieren zegt natuurlijk nog niet zo veel. Zoals je ziet hebben de vleeskuikens (Rav code E5.10) veel minder uitstoot in ammoniak per dier dan bijvoorbeeld 1 koe: 
 
