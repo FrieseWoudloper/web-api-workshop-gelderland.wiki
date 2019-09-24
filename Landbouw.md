@@ -1,6 +1,6 @@
 In deze workshop gaan we aan de slag met gegevens uit de [Landbouw directory](https://gisserver.gelderland.nl/services/rest/services/Landbouw).     
 
-Als je hierin kijkt zul je 4 _services_ zien staan.  Hierin kunnen meerdere kaartlagen of _layers_ staan. In de beschrijving van een service kun je zien tot welke _layers_ de service toegang verleent. 
+Als je hierin kijkt zul je vier _services_ zien staan.  Hierin kunnen meerdere kaartlagen of _layers_ staan. In de beschrijving van een service kun je zien tot welke _layers_ de service toegang verleent. 
 
 
 :arrow_forward: Bekijk welke layers er in de landbouw services staan: https://gisserver.gelderland.nl/services/rest/services/Landbouw
