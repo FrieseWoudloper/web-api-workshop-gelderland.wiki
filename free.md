@@ -225,7 +225,7 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
 
 :arrow_forward: Verifieer op [HMpaal.nl](http://www.HMpaal.nl) of we de juiste hectometerpaal hebben gevonden.
->Let op: het hectometerpunt in het zoekresultaat is uitgedrukt als het aantal _hectometers_ vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven! @@ Maak duidelijk dit je hier in het query resultaat een komma voor het laatste getal moet toevoegen voordat je het gebruikt voor HMpaal.nl. Heb je trouwens express de locatie gekozen van de Rijks ict Noord meetup? :)
+>Let op: het hectometerpunt in het zoekresultaat is uitgedrukt als het aantal _hectometers_ vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven. Je moet dus het nummer van de hectometerpaal delen door 10 en een komma gebruiken als decimaal scheidingsteken!
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-06.png)
 
