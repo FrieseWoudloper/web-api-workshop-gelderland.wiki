@@ -1,4 +1,4 @@
-In het volgende deel van de workshop zijn we op zoek naar informatie over ongevallen in Gelderland. Ook hiervoor kunnen we een van de gis services raadplegen, namelijk het ongevallen archief.
+In het volgende deel van de workshop zijn we op zoek naar informatie over ongevallen in Gelderland. Ook hiervoor kunnen we een van de GIS services raadplegen, namelijk het ongevallen archief.
  
 De request URL is als volgt opgebouwd: `[URL service]/[layer ID]/[operation]`.     
 
