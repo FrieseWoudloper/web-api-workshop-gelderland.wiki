@@ -150,37 +150,37 @@ Request:
 
 ## Zoeken binnen één provincie
 
-Is er eigenlijk ook in Sint Jansstraat in Gelderland? Laten we dat eens uitzoeken.
+Is er eigenlijk ook in Sint Jansstraat in Zuid-Holland? Laten we dat eens uitzoeken.
 
-Om aan te geven dat we alleen resultaten in Gelderland willen, breiden we de waarde van `q` uit met `provincienaam:Gelderland`.
+Om aan te geven dat we alleen resultaten in Zuid-Holland willen, breiden we de waarde van `q` uit met `provincienaam:Zuid-Holland`.
 
 Met `fq=type:weg` geven we aan dat we alleen op zoek zijn naar wegen.
 
 Query parameters:
 ``` 
-    q:     Sint Jansstraat AND provincienaam:Gelderland
+    q:     Sint Jansstraat AND provincienaam:Zuid-Holland
     fl:    weergavenaam, type, provincienaam, score
     fq:    type:weg
 ```
 
 Request:    
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat AND provincienaam:Gelderland&fl=weergavenaam, type, provincienaam, score&fq=type:weg](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20AND%20provincienaam:Gelderland&fl=weergavenaam,%20type,%20provincienaam,%20score&type:weg)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat AND provincienaam:Zuid-Holland&fl=weergavenaam, type, provincienaam, score&fq=type:weg](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20AND%20provincienaam:Zuid-Holland&fl=weergavenaam,%20type,%20provincienaam,%20score&type:weg)
 
 Dit gaat niet goed! We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland. Wat is er aan de hand?     
     
-LocatieServer negeert het koppelteken in Gelderland en beperkt de zoekopdracht tot provincies met _Zuid_ <u>of</u> _Holland_ in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen. @@ Dit hele gedeelte is niet meer van toepassing omdat Gelderland wel Jansstraat (zonder Sint) een aantal keren heeft.
+LocatieServer negeert het koppelteken in Zuid-Holland en beperkt de zoekopdracht tot provincies met _Zuid_ <u>of</u> _Holland_ in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen. 
 
 Query parameters:
 ``` 
-    q:     Sint Jansstraat AND provincienaam:"Gelderland"
+    q:     Sint Jansstraat AND provincienaam:"Zuid-Holland"
     fl:    weergavenaam, type, provincienaam, score
     fq:    type:weg
 ```
 
 Request:    
-[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat AND provincienaam:"Gelderland"&fl=weergavenaam, type, provincienaam, score&fq=type:weg](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20AND%20provincienaam:%22Gelderland%22&fl=weergavenaam,%20type,%20provincienaam,%20score&fq=type:weg)
+[https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat AND provincienaam:"Zuid-Holland"&fl=weergavenaam, type, provincienaam, score&fq=type:weg](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%20AND%20provincienaam:%22Zuid-Holland%22&fl=weergavenaam,%20type,%20provincienaam,%20score&fq=type:weg)
 
-Er is dus géén Sint Jansstraat in Gelderland.
+Er is dus géén Sint Jansstraat in Zuid-Holland.
 
 :arrow_forward: Probeer zelf uit te zoeken hoe vaak de woonplaatsnaam _Winsum_ voorkomt in Nederland.     
 :arrow_forward: In welke provincie(s) ligt Winsum?     
