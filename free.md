@@ -230,7 +230,7 @@ Request:
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-06.png)
 
    
-:arrow_forward: Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (`lat=52.080`, `lon=4.313`). @@ dit komt op meerdere plaatsen in de workshop voor maar ik heb er vaak last van dat ik denk dat mijn queries kloppen en dan kijk ik naar Postman en dan snap ik eigenlijk niet waarom mijn query niet werkt. hier is het bv deze query: https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:weg&lat=52.080&lon=4.313&fl=bron,%20wegnummer,%20weergavenaam&rows=1
+:arrow_forward: Vraag de tien wegen op die het dichtst bij het Binnenhof liggen (`lat=52.080`, `lon=4.313`). 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Guicciardini_Binnenhof.jpg/800px-Guicciardini_Binnenhof.jpg)    
 _Het Binnenhof, circa 1600, door Lodovico Guicciardini._
