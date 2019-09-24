@@ -12,13 +12,13 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen)
 
-:arrow_forward: Stuur bovenstaand request naar LocatieServer en bekijk het antwoord dat je terugkrijgt. @@ Ik wist niet waar ik dit specifiek moest plaatsen maar de de Locatieserver documentatie link, rechts op het scherm werkt niet. Verder is het een misschien een idee om de hele hoofdstuk meer Gelderland orientated te maken maar dat hebben jullie waarschijnlijk al overwogen. Verder wou ik ook zeggen dat ik mij afvroeg of de locatieserver standaard een beperking heeft van 10 resultaten?
+:arrow_forward: Stuur bovenstaand request naar LocatieServer en bekijk het antwoord dat je terugkrijgt.
 
-Het eerste zoekresultaat is:
+Standaard geeft LocatieServer 10 zoekresultaten terug. Het eerste resultaat is:
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-01.png)
 
-Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl` en het aantal rijen met `rows`. @@ Wellicht dat je het verschil kunt uitleggen tussen fl en fq
+Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl` en het aantal rijen met `rows`. fl staat in dit geval voor _field list_.
 
 Query parameters:
 ``` 
