@@ -70,6 +70,8 @@ Het request wordt dan:
 
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
+> Het bestand is zo groot, dat het misschien niet lukt om het te kopiëren naar geojson.io. In dat geval kun je het aantal features ook beperken door de query-parameter `resultRecordCount=10` toe te voegen. Het request wordt dan [https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5&resultRecordCount=10](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5&resultRecordCount=10)
+
 ## Rav code, dieraantallen en emissiefactoren per stal
 
 Stel dat we alleen maar een overzicht willen hebben van de emissiefactoren en dieraantallen per stal en helemaal niet geïnteresseerd zijn in de andere attributen, ook niet de geometrie. Wat wordt dan het request? 
