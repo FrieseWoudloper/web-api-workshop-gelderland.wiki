@@ -20,7 +20,7 @@ We hebben nu de request URL achterhaald. Nu de juiste query parameters nog!
 ## Attribuutgegevens in JSON 
 
 Laten we beginnen met een eenvoudig request: Vraag alle attribuutgegevens op in JSON formaat.
-We gebruiken ook de `returnDistinctValues` parameter hier om enkel unieke features output te krijgen. 
+We gebruiken ook de `returnDistinctValues` parameter hier om enkel unieke features in de output te krijgen. 
 
 Query parameters:    
 
