@@ -4,7 +4,7 @@ De request URL is als volgt opgebouwd: `[URL service]/[layer ID]/[operation]`.
 
 De service waar informatie over de ongevallen te vinden is staat in https://gisserver.gelderland.nl/services/rest/services/Infra 
 
-> zie je dat we nu in een andere service directory zitten
+> Zie je dat we nu in een ander deel van de services directory zitten?
 
 :arrow_forward: Zoek in de service beschrijving naar de service InVkMo_Ongevallen_Archief en noteer welke laag ID er beschikbaar is. 
 
