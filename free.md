@@ -65,7 +65,7 @@ Naast adressen komen er in ons zoekresultaat ook wegen en postcodes voor.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-02.png)
 
-Met `fq` kunnen we een filter opgeven. Het standaard filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. LocatieServer zoekt standaard dus naar gemeenten, woonplaatsen, wegen, postcodes en adressen. Door het filter aan te passen, kunnen we afdwingen dat LocatieServer alleen adressen teruggeeft in het zoekresultaat.
+Met `fq` kunnen we een filter opgeven. fq is de afkorting van _filter query_. Het standaard filter is `type:(gemeente OR woonplaats OR weg OR postcode OR adres)`. LocatieServer zoekt standaard dus naar gemeenten, woonplaatsen, wegen, postcodes en adressen. Door het filter aan te passen, kunnen we afdwingen dat LocatieServer alleen adressen teruggeeft in het zoekresultaat.
 
 Query parameters:
 ``` 
