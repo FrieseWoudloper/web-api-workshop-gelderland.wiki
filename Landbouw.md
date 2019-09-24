@@ -245,12 +245,9 @@ Query parameters:
     geometryPrecision  5
 ```	
 Request:    
-[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=geojson&returnGeometry=true&where=ravcode_orig LIKE 'K%'&geometryPrecision=4&outSR=28992](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=geojson&returnGeometry=true&where=ravcode_orig%20LIKE%20%27K%%27&geometryPrecision=4&outSR=28992)
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=geojson&returnGeometry=true&where=ravcode_orig LIKE 'K%'&geometryPrecision=5&outSR=28992](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?outFields=ravtabel_org,ravcode_orig,omschrijving_stalsysteem,dieraantal,nh3_factor,nge_factor&f=geojson&returnGeometry=true&where=ravcode_orig%20LIKE%20%27K%%27&geometryPrecision=5&outSR=28992)
 
 :arrow_forward: Vraag de punt locaties van paarden stallen op in  Rijksdriehoekscoördinaten.
-
-Ten eerste werkt het resultaat van de query niet in Geojson.io. Hij toont de resultaat boven de Noordpool. Ik weet niet of dit een beperking is van Geojson.io. 
-Ten tweede tonen de query params een geometryprecision van 5 terwijl de query zelf een precision van 4 heeft. @@
 
 In deze oefening hebben we gezien dat het vrij eenvoudig is met de ArcGIS REST API - als je maar weet hoe je het request moet samenstellen.
 
