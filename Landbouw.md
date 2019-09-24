@@ -141,7 +141,7 @@ Request:
 
 :arrow_forward: Bepaal de top 3 met de meeste dieren per stal.
 
-:arrow_forward: Pas het request zo aan dat je het gehele adress van de stal kan achterhalen. Tip: Breid de `outFields` uit.  
+:arrow_forward: Pas het request zo aan dat je het gehele adres van de stal kan achterhalen. Tip: Breid de `outFields` uit.  
 
 ## Top 3 meeste uitstoot Ammoniak & Fijnstof.
 
