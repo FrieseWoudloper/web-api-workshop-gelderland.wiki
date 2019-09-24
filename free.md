@@ -12,13 +12,13 @@ Query parameters:
 Request:     
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint Jansstraat 4 Groningen](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=Sint%20Jansstraat%204%20Groningen)
 
-:arrow_forward: Stuur bovenstaand request naar LocatieServer en bekijk het antwoord dat je terugkrijgt. 
+:arrow_forward: Stuur bovenstaand request naar LocatieServer en bekijk het antwoord dat je terugkrijgt. @@ Ik wist niet waar ik dit specifiek moest plaatsen maar de de Locatieserver documentatie link, rechts op het scherm werkt niet. Verder is het een misschien een idee om de hele hoofdstuk meer Gelderland orientated te maken maar dat hebben jullie waarschijnlijk al overwogen.
 
 Het eerste zoekresultaat is:
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-01.png)
 
-Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl` en het aantal rijen met `rows`.
+Om het iets overzichtelijker te maken, beperken we het aantal attributen in de uitvoer met de parameter `fl` en het aantal rijen met `rows`. @@ Wellicht dat je het verschil kunt uitleggen tussen fl en fq
 
 Query parameters:
 ``` 
@@ -42,7 +42,7 @@ Geldige waarden voor `bron` zijn:
 * `NWB`: Nationaal Wegen Bestand,
 * `BAG/NWB`: BAG openbare ruimtes die gekoppeld zijn met NWB wegen,
 * `DKK`: Digitale Kadastrale Kaart,
-* `Bestuurlijke Grenzen`,
+* `Bestuurlijke Grenzen`, @@ Dit mist een beschrijving
 * `CBS`: Centraal Bureau voor de Statistiek,
 * `HWH`: Het Waterschapshuis.
 
@@ -168,7 +168,7 @@ Request:
 
 Dit gaat niet goed! We krijgen weliswaar zoekresultaten terug, maar die liggen in Noord-Holland. Wat is er aan de hand?     
     
-LocatieServer negeert het koppelteken in Gelderland en beperkt de zoekopdracht tot provincies met _Zuid_ <u>of</u> _Holland_ in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen.
+LocatieServer negeert het koppelteken in Gelderland en beperkt de zoekopdracht tot provincies met _Zuid_ <u>of</u> _Holland_ in de naam! Dit voorkomen we door de provincienaam tussen aanhalingstekens te plaatsen. @@ Dit hele gedeelte is niet meer van toepassing omdat Gelderland wel Jansstraat (zonder Sint) een aantal keren heeft.
 
 Query parameters:
 ``` 
@@ -204,7 +204,7 @@ Request:
 
 LocatieServer weet dus dat met _Den Bosch_ en _'s-Hertogenbosch_ dezelfde woonplaats wordt bedoeld.
 
-:arrow_forward: Probeer nu zelf de woonplaatscode en coördinaten van Gelderlandplein 1 in Den Haag op te vragen uit de BAG.
+:arrow_forward: Probeer nu zelf de woonplaatscode en coördinaten van Gelderlandplein 1 in Den Haag op te vragen uit de BAG. @@ Idem Dit hele gedeelte moet query en al bijgewerkt worden, inclusief de Postman request. De zin zou ik hetzelfde houden alleen ipv Den haag zet je dan Eindhoven neer en vervang je oude query in Postman met dit: https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?q=straatnaam="Gelderlandplein" AND huis_nlt=1&fl=weergavenaam, type, woonplaatscode, centroide_ll&bron=bag
 
 ## Zoeken naar objecten in de buurt
 
@@ -225,7 +225,7 @@ Request:
 [https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron, hectometernummer, wegnummer, weergavenaam&rows=1](https://geodata.nationaalgeoregister.nl/locatieserver/v3/free?fq=type:hectometerpaal&lat=53.197&lon=6.525&fl=bron,%20hectometernummer,%20wegnummer,%20weergavenaam&rows=1)
 
 :arrow_forward: Verifieer op [HMpaal.nl](http://www.HMpaal.nl) of we de juiste hectometerpaal hebben gevonden.
->Let op: het hectometerpunt in het zoekresultaat is uitgedrukt als het aantal _hectometers_ vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven!
+>Let op: het hectometerpunt in het zoekresultaat is uitgedrukt als het aantal _hectometers_ vanaf het (fictieve) nulpunt. In ons geval is dat knooppunt Zaandam. Op HMpaal.nl moeten we het aantal _kilometers_ vanaf het nulpunt opgeven! @@ Maak duidelijk dit je hier in het query resultaat een komma voor het laatste getal moet toevoegen voordat je het gebruikt voor HMpaal.nl. Heb je trouwens express de locatie gekozen van de Rijks ict Noord meetup? :)
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop/blob/master/img/pdok-06.png)
 
