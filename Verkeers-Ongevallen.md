@@ -174,7 +174,7 @@ Het request van de vorige keer kunnen we snel aanpassen om bijvoorbeeld het aant
 
 https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0
 
-:arrow_forward: Pas het request aan zodat je alleen de ongevallen mee telt waarbij dodelijke slachtoffers zijn gevallen. Hint: Dit doe je door een filter toe te voegen bij `where` 
+:arrow_forward: Pas het request aan, zodat je alleen de ongevallen mee telt waarbij dodelijke slachtoffers zijn gevallen. Hint: Dit doe je door een filter toe te voegen bij `where` 
 
 ## Aantal slachtoffers binnen één kilometer van het Provinciehuis. 
 
