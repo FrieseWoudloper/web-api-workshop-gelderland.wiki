@@ -181,7 +181,7 @@ Stel je bent alleen geïnteresseerd in paarden. Hoe vragen we deze gegevens op m
 
 De rav code voor paarden begin met de letter K. We moeten dus in het veld met Rav code de tekst doorzoeken of deze begint met de letter K. We gebruiken de `where` parameter om een filter op te zetten. 
 
-Een text doorzoeken of matchen heet een `string function`. 
+Een tekst doorzoeken of matchen heet een `string function`. 
 
 Als we zouden zeggen: `ravcode_orig = 'K'` dan krijgen we 0 resultaten terug. Omdat de Rav code niet precies alleen de letter 'K' is maar veel langer. Een `=` vergelijking moet precies matchen aan allebeid de kanten van het teken. 
 
