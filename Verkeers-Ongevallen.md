@@ -109,7 +109,7 @@ request:
 
 :arrow_forward: Achterhaal de waarde van `exceededTransferLimit` in het antwoord van de server. Wat kun je hieruit afleiden?
 
-`exceededTransferLimit=true` betekent dat we nog niet bij de laatste feature zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste feature op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert.
+`exceededTransferLimit=true` betekent dat we nog niet bij de laatste feature zijn. Als we `resultOffset` steeds met 1000 ophogen, vragen we pas bij `resultoffset=19000` de laatste feature op. Het key-value pair `exceededTransferLimit=true` komt dan niet meer voor in het JSON bestand dat de service retourneert. @@ Dit tekst klopt niet. Als er 514404 features in totaal zijn dan moet resultOffset op 513404 staan.
 
 >Ontwikkelaars kunnen hier slim gebruik van maken. Door te checken op de aanwezigheid van `exceededTransferLimit=true` in het antwoord van de service, kunnen ze snel en eenvoudig vaststellen of er meer requests nodig zijn om alle features op te halen die voldoen aan de query.
 
@@ -154,7 +154,7 @@ Query parameters:
 request:
 [https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[
 {"statisticType":"count", "onStatisticField":"OBJECTID", "outStatisticFieldName":"aantal_ongevallen"}]&groupByFieldsForStatistics=gemeente 
-](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=%20[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22slachtoffers%22,%22outStatisticFieldName%22:%22aantal_slachtoffers%22}]&groupByFieldsForStatistics=gemeente)
+](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=%20[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22slachtoffers%22,%22outStatisticFieldName%22:%22aantal_slachtoffers%22}]&groupByFieldsForStatistics=gemeente) @@ De link lijkt aantal ongelukken te tonen maar als je erop klikt (en ook hier op de achergrond kijkt, gaat het om een request die de aantal slachtoffers naar voren haalt.
 
 :arrow_forward: Bepaal het aantalongevallen per gemeente door bovenstaand request uit te voeren.
 
