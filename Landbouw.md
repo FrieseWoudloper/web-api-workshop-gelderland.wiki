@@ -145,7 +145,7 @@ Request:
 
 ## Top 3 meeste uitstoot ammoniak & fijnstof
 
-Het aantal dieren zegt natuurlijk nog niet zo veel. Zoals je ziet hebben de vleeskuikens (Rav code E5.10) veel minder uitstoot in ammoniak per dier dan bijvoorbeeld 1 koe: 
+Het aantal dieren zegt natuurlijk nog niet zo veel. Zoals je ziet hebben de vleeskuikens (Rav code E5.10) veel minder uitstoot in ammoniak per dier dan bijvoorbeeld één koe: 
 
 | Rav Code | dier | ammoniak | 	geur | 	fijnstof |
 |-------   |------| ---------|-------|-----------|
