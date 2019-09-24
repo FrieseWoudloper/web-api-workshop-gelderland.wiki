@@ -48,7 +48,7 @@ Attributen selecteren we met de `outFields` parameter. Met een wildcard (`*`) kr
 
 De `f` parameter gebruiken we voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.
 
-Door de `geometryPrecision` wat omlaag te zetten, bijvoorbeeld op 5, krijgen we een minder groot bestand terug. De default waarde is 15. Dit komt neer op een precisie hoger dan 110 microns! Dit is [behoorlijke overkill](https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude). Het is daarom een goede gewoonte de `geometryPrecision` wat omlaag te schroeven.  
+Door de `geometryPrecision` omlaag te zetten, bijvoorbeeld op 5, krijgen we een minder groot bestand terug. De default waarde is 15. Dit komt neer op een precisie hoger dan 110 microns! Dit is [behoorlijke overkill](https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude). Het is daarom een goede gewoonte de `geometryPrecision` wat omlaag te schroeven.  
 
 Query parameters:    
 
