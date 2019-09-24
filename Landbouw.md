@@ -154,7 +154,7 @@ Het aantal dieren zegt natuurlijk nog niet zo veel. Zoals je ziet hebben de vlee
 
 Laten we de top 3 gaan opvragen van stallen met de meeste fijnstof en meeste ammoniak uitstoot. Dit betekend dat we het dieraantal maal de factor van fijnstof uitstoot moeten pakken. Als we naar de service omschrijving kijken dan zien we dat het attribuut `fijnstofem_factor` en `nge_factor` ook beschikbaar zijn. 
 
-Dit worden 2 requests, één voor fijnstof en één voor ammoniak. 
+Dit worden twee requests, één voor fijnstof en één voor ammoniak. 
 
 Query parameters:    
 ```
