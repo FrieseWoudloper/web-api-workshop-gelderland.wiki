@@ -166,7 +166,7 @@ Request:
 "outStatisticFieldName":"aantal_slachtoffers"}] -->
 ## Op welke dag van de week de meeste ongevallen?
 
-Het request van de vorige keer kunnen we snel aanpassen om bijvoorbeeld het aantal ongevallen per dag van de week te bekijken, of bij welke weg beheerder de meeste ongevallen gebeuren. 
+Het request van de vorige keer kunnen we snel aanpassen om bijvoorbeeld het aantal ongevallen per dag van de week te bekijken, of bij welke wegbeheerder de meeste ongevallen gebeuren. 
 
 :arrow_forward: Pas het vorige request aan met `dag` en `beheerder` 
 
