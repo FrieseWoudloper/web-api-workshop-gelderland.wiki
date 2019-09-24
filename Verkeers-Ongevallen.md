@@ -154,9 +154,9 @@ Query parameters:
 request:
 [https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=[
 {"statisticType":"count", "onStatisticField":"OBJECTID", "outStatisticFieldName":"aantal_ongevallen"}]&groupByFieldsForStatistics=gemeente 
-](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=%20[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22slachtoffers%22,%22outStatisticFieldName%22:%22aantal_slachtoffers%22}]&groupByFieldsForStatistics=gemeente) @@ De link lijkt aantal ongelukken te tonen maar als je erop klikt (en ook hier op de achergrond kijkt, gaat het om een request die de aantal slachtoffers naar voren haalt.
+](https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0/query?where=1=1&f=pjson&outStatistics=%20[{%22statisticType%22:%22sum%22,%22onStatisticField%22:%22slachtoffers%22,%22outStatisticFieldName%22:%22aantal_slachtoffers%22}]&groupByFieldsForStatistics=gemeente) @@ De link lijkt aantal ongelukken te tonen maar als je erop klikt (en ook hier in edit kijkt, gaat het om een request die de aantal slachtoffers naar voren haalt.
 
-:arrow_forward: Bepaal het aantalongevallen per gemeente door bovenstaand request uit te voeren.
+:arrow_forward: Bepaal het aantal ongevallen per gemeente door bovenstaand request uit te voeren.
 
 :arrow_forward: Pas het request aan, zodat het  aantal slachtoffers per gemeente opgevraagd wordt.
 <!-- 
