@@ -170,7 +170,7 @@ Het request van de vorige keer kunnen we snel aanpassen om bijvoorbeeld het aant
 
 :arrow_forward: Pas het vorige request aan met `dag` en `beheerder` 
 
-:arrow_forward: Zijn er nog meer atributen die je intersant lijken om te onderzoeken? Kijk goed naar de layer beschrijving om er achter te komen wat er allemaal mogelijk is. 
+:arrow_forward: Zijn er nog meer attributen die je interessant lijken om te onderzoeken? Kijk goed naar de layer beschrijving om er achter te komen wat er allemaal mogelijk is. 
 
 https://gisserver.gelderland.nl/services/rest/services/Infra/InVkMo_Ongevallen_Archief/MapServer/0
 
