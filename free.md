@@ -42,7 +42,7 @@ Geldige waarden voor `bron` zijn:
 * `NWB`: Nationaal Wegen Bestand,
 * `BAG/NWB`: BAG openbare ruimtes die gekoppeld zijn met NWB wegen,
 * `DKK`: Digitale Kadastrale Kaart,
-* `Bestuurlijke Grenzen`, @@ Dit mist een beschrijving
+* `Bestuurlijke Grenzen`: Gemeente, provincie en rijksgrenzen
 * `CBS`: Centraal Bureau voor de Statistiek,
 * `HWH`: Het Waterschapshuis.
 
