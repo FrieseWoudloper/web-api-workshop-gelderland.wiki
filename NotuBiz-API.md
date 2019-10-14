@@ -70,6 +70,8 @@ Maar de API maakt meer mogelijk. Zo kun je de API gebruiken om documenten te sel
 
 Met de API is het ook heel eenvoudig (en relatief goedkoop) om mee te doen met [Open Stateninformatie](https://zoek.openstateninformatie.nl/#/). Open Stateninformatie is een initiatief van de provincies Flevoland, Limburg, Noord-Holland, Utrecht en Zuid-Holland samen met Open State Foundation. Via de website van Open Stateninformatie kunnen geïnteresseerden snel en eenvoudig stateninformatie van meerdere provincies doorzoeken. Omdat de provincie Gelderland haar Stateninformatie beschikbaar stelt via de NotuBiz API is aansluiten relatief eenvoudig. Er is namelijk al een standaardkoppeling voor de Notubiz API.
 
+# Bonusmateriaal
+
 :arrow_forward: Zoek op [OpenStateninformatie](https://zoek.openstateninformatie.nl/#/) naar het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_. Het was een ingekomen stuk voor een vergadering op 19 september. Maar van welk gremium en wat stond er nog meer op de agenda?     
 
 Open Stateninformatie kopieert periodiek alle metadata en documenten uit stateninformatiesystemen naar een eigen database. Ze doet dit door gebruik te maken van de API's van de stateninformatiesystemen, waaronder Notubiz. Nadat de documenten gekopieerd zijn, worden ze geïndexeerd. Hierdoor kunnen we niet alleen op de metadata, maar ook op de inhoud van de documenten kunnen zoeken.     
