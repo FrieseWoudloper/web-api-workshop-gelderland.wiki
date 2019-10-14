@@ -67,7 +67,7 @@ Het request wordt dan:
 
 > De URL van een request heeft een vaste structuur: de URL van de service uitgebreid met het layer id en de operation (meestal query), dan een vraagteken gevolgd door de query parameters met hun waarden. Wanneer er meerdere query parameters zijn, worden ze gescheiden door een ampersand (&).
 
-:arrow_forward: Vraag alle gegevens van de emmissie per stal op. 
+:arrow_forward: Vraag de emissiegegevens van de eerste 25 stallen in de dataset op.
 
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
 
