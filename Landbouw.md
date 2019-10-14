@@ -73,7 +73,7 @@ Het request wordt dan:
 
 > We hebben de eerste 25 stallen in de dataset opgevraagd, maar in de kaart zien we minder dan 25 markers. Hoe kan dat?
 > Open het tabblad _Table_ op geojson.io en bekijk de gegevens in de kolommen `adres`, `dieraantal` en `herkomst_xy`.
-> Als locatie van de stal wordt meestal het middelpunt van het bedrijf genomen. Een bedrijf heeft vaak meer dan één stal. Die stallen komen in de kaart op elkaar te liggen. geojson.io is maar een hele simpele kaartviewer en kan daar niet goed mee overweg. Als je op een marker klikt, krijg je alleen de informatie van de eerste stal op die locatie te zien. 
+> Als locatie van de stal wordt meestal het middelpunt van het bedrijf genomen. Een bedrijf heeft vaak meer dan één stal. Die stallen komen in de kaart op elkaar te liggen. geojson.io is maar een hele simpele kaartviewer en kan daar niet goed mee overweg. Als je op een marker klikt, krijg je alleen de informatie van de laatste stal in de dataset op die locatie te zien. 
 
 ## Rav code, dieraantallen en emissiefactoren per stal
 
