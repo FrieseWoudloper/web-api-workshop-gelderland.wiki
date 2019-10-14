@@ -45,7 +45,7 @@ Query parameters:
 ```
 
 Het request wordt dan:     
-[https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-01-01 00:00:00&date_to=2019-04-01 00:00:00&format=json&version=1.10.8&page=1](https://api.notubiz.nl/events?organisation_id=1769&date_from=2019-01-01%2000:00:00&date_to=2019-04-01%2000:00:00&format=json&version=1.10.8&page=1)
+[https://api.notubiz.nl/events?organisation_id=1769&gremia_ids[]=6300&date_from=2019-01-01 00:00:00&date_to=2019-04-01 00:00:00&format=json&version=1.10.8&page=1](https://api.notubiz.nl/events?organisation_id=1769&gremia_ids[]=6300&date_from=2019-01-01%2000:00:00&date_to=2019-04-01%2000:00:00&format=json&version=1.10.8&page=1)
 
 In het resultaat van het request kun je zien dat er twee commissievergaderingen waren in die periode, op 16 januari en 13 februari. De id's van de vergaderingen zijn respectievelijk 452286 en 452289. Met deze id's kun je aanvullende informatie opvragen.
 
