@@ -76,7 +76,7 @@ Open Stateninformatie kopieert periodiek alle metadata en documenten uit stateni
  
 Open Stateninformatie maakt niet alleen gebruik van API's, de functionaliteit en gegevens van Open Stateninformatie worden op hun beurt ook weer beschikbaar gesteld via een API. We kunnen dus onze eigen applicatie bouwen gebruik makend van de [Open Stateninformatie API](https://github.com/ontola/ori-search/blob/master/docs.md)!
 
-> Vraag de metadata en inhoud van het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_ op via de Open Stateninformatie API. Dit doe je door in het overzicht met zoekresultaten voor het betreffende document te klikken op _Meer_ > _Data_.
+:arrow_forward:  Vraag de metadata en inhoud van het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_ op via de Open Stateninformatie API. Dit doe je door in het overzicht met zoekresultaten voor het betreffende document te klikken op _Meer_ > _Data_.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-03.png)
 
