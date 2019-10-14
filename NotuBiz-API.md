@@ -86,7 +86,7 @@ Als we de metadata bekijken, zien we dat de informatie niet uit NotuBiz, maar ui
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-04.png)
 
-De Gemeente Oplossingen API van Flevoland heeft als endpoint: https://stateninformatie.flevoland.nl/api/v2
+Het endpoint van de Gemeente Oplossingen API van Flevoland kunnen we afleiden uit de download URL van het gevonden document: https://stateninformatie.flevoland.nl/api/v2
 
 In tegenstelling tot de NotuBiz API van Gelderland, is de documentatie van de Gemeente Oplossingen API van Flevoland online te raadplegen.
 
