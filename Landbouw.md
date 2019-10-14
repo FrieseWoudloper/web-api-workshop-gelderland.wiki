@@ -34,43 +34,42 @@ Voor een geldig request, moeten we aan de URL ook nog query parameters toevoegen
 Hierna volgt een aantal voorbeelden van requests. Je kunt de requests in de browser, maar ook in Postman uitvoeren.
 
 
-## Alle gegevens in de layer
+## Gegevens opvragen
 
-Met ons eerste request vragen we alle gegevens in de layer op. Alle _features_ met alle attributen. Een feature is een object, vergelijkbaar met een rij in een tabel.
+Met ons eerste request vragen we de attributen van de eerste 25 _features_ in de layer op. Een feature is een object, vergelijkbaar met een rij in een tabel.
 
 De geometrie willen we in GeoJSON formaat. GeoJSON is een handig, omdat veel software er standaard ondersteuning voor biedt. Dat scheelt een hoop gedoe met ingewikkelde conversies.
 
-Voor deze bevraging breiden we de request URL uit met vier parameters: `where`, `outFields`, `geometryPrecision` en `f`.
+Voor deze bevraging breiden we de request URL uit met vijf parameters: `where`, `outFields`, `geometryPrecision`, `resultRecordCount` en `f`.
 
 Met de `where` parameter kunnen we features filteren. De parameter is verplicht. Als we alle features willen, geven we de waarde `1=1` op. 
 
 Attributen selecteren we met de `outFields` parameter. Met een wildcard (`*`) krijgen we alle attributen.
 
-De `f` parameter gebruiken we voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.
+Met `geometryPrecision` bepalen we het aantal decimalen van de geometrie. Door deze waarde kleiner te maken, bijvoorbeeld 5, krijgen we een minder groot bestand terug. De default waarde is 15. Dit komt neer op een precisie hoger dan 110 microns! Dit is [behoorlijke overkill](https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude). Het is daarom een goede gewoonte de `geometryPrecision` wat omlaag te schroeven.  
 
-Door de `geometryPrecision` omlaag te zetten, bijvoorbeeld op 5, krijgen we een minder groot bestand terug. De default waarde is 15. Dit komt neer op een precisie hoger dan 110 microns! Dit is [behoorlijke overkill](https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude). Het is daarom een goede gewoonte de `geometryPrecision` wat omlaag te schroeven.  
+We beperken het aantal features in het antwoord van de service met `resultRecordCount`.
+
+De `f` parameter gebruiken we voor het specificeren van het formaat waarin de service de gegevens retourneert. Geldige waarden zijn bijvoorbeeld `html`, `json` en `geojson`.
 
 Query parameters:    
 
 ```
     where:                 1=1	
     outFields:             *
-    f:                     geojson
     geometryPrecision      5 
+    resultRecordCount      25
+    f:                     geojson
 ```
 
 Het request wordt dan:    
-[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5)
+[https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&geometryPrecision=5&resultRecordCount=25&f=geojson](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&geometryPrecision=5&resultRecordCount=25&f=geojson)
 
 > De URL van een request heeft een vaste structuur: de URL van de service uitgebreid met het layer id en de operation (meestal query), dan een vraagteken gevolgd door de query parameters met hun waarden. Wanneer er meerdere query parameters zijn, worden ze gescheiden door een ampersand (&).
 
 :arrow_forward: Vraag alle gegevens van de emmissie per stal op. 
 
-> Het resultaat is een groot JSON-bestand, dus het kan even duren voordat het in je browser of Postman verschijnt.
-
 :arrow_forward: Kopieer de GeoJSON die de service retourneert naar http://geojson.io en bekijk het resultaat.  
-
-> Het bestand is zo groot, dat het misschien niet lukt om het te kopiëren naar geojson.io. In dat geval kun je het aantal features ook beperken door de query-parameter `resultRecordCount=10` toe te voegen. Het request wordt dan [https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5&resultRecordCount=10](https://gisserver.gelderland.nl/services/rest/services/Landbouw/Lb_Veehouderij_emissiepunt/MapServer/0/query?where=1=1&outFields=*&f=geojson&geometryPrecision=5&resultRecordCount=10)
 
 ## Rav code, dieraantallen en emissiefactoren per stal
 
