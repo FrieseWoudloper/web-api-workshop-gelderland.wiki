@@ -72,15 +72,25 @@ Met de API is het ook heel eenvoudig (en relatief goedkoop) om mee te doen met [
 
 ## Bonusmateriaal
 
-:arrow_forward: Zoek op [OpenStateninformatie](https://zoek.openstateninformatie.nl/#/) naar het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_. Het was een ingekomen stuk voor een vergadering op 19 september. Maar van welk gremium en wat stond er nog meer op de agenda?     
+:arrow_forward: Zoek op [OpenStateninformatie](https://zoek.openstateninformatie.nl/#/) naar het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_.  
 
-Open Stateninformatie kopieert periodiek alle metadata en documenten uit stateninformatiesystemen naar een eigen database. Ze doet dit door gebruik te maken van de API's van de stateninformatiesystemen, waaronder Notubiz. Nadat de documenten gekopieerd zijn, worden ze geïndexeerd. Hierdoor kunnen we niet alleen op de metadata, maar ook op de inhoud van de documenten kunnen zoeken.     
+Open Stateninformatie kopieert periodiek de metadata en inhoud van documenten uit stateninformatiesystemen naar een eigen database. Ze doet dit door gebruik te maken van de API's van de stateninformatiesystemen, waaronder Notubiz. Open Stateninformatie maakt het mogelijk om niet alleen op de metadata, maar ook op de inhoud van documenten te zoeken.
  
-Open Stateninformatie maakt niet alleen gebruik van API's, de functionaliteit en gegevens van Open Stateninformatie worden op hun beurt ook weer beschikbaar gesteld via een API. We kunnen dus onze eigen applicatie bouwen gebruik makend van de [Open Stateninformatie API](https://github.com/ontola/ori-search/blob/master/docs.md)!
+Open Stateninformatie maakt niet alleen *gebruik* van API's, maar *publiceert* de gegevens ook weer via een API. We kunnen onze eigen applicatie bouwen op de stateninformatie van de aangesloten provincies gebruik makend van de [Open Stateninformatie API](https://github.com/ontola/ori-search/blob/master/docs.md)!
 
 :arrow_forward:  Vraag de metadata en inhoud van het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_ op via de Open Stateninformatie API. Dit doe je door in het overzicht met zoekresultaten voor het betreffende document te klikken op _Meer_ > _Data_.
 
 ![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-03.png)
+
+Als we de metadata bekijken, zien we dat de informatie niet uit NotuBiz, maar uit Gemeente Oplossingen komt.
+
+![](https://github.com/FrieseWoudloper/web-api-workshop-gelderland/blob/master/img/notubiz-04.png)
+
+De Gemeente Oplossingen API van Flevoland heeft als endpoint: https://stateninformatie.flevoland.nl/api/v2
+
+In tegenstelling tot de NotuBiz API van Gelderland, is de documentatie van de Gemeente Oplossingen API van Flevoland online te raadplegen.
+
+:arrow_forward: Bekijk de documentatie van de Gemeente Oplossingen API door op de URL van het endpoint te klikken.
 
 
 
