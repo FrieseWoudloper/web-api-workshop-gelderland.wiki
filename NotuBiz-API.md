@@ -74,7 +74,7 @@ Met de API is het ook heel eenvoudig (en relatief goedkoop) om mee te doen met [
 
 :arrow_forward: Zoek op [OpenStateninformatie](https://zoek.openstateninformatie.nl/#/) naar het document _Mededeling m.b.t. beheer edelherten Oostvaardersplassen vanaf 1 januari 2020_.  
 
-Open Stateninformatie kopieert periodiek de metadata en inhoud van documenten uit stateninformatiesystemen naar een eigen database. Ze doet dit door gebruik te maken van de API's van de stateninformatiesystemen, waaronder Notubiz. Open Stateninformatie maakt het mogelijk om niet alleen op de metadata, maar ook op de inhoud van documenten te zoeken.
+Open Stateninformatie kopieert periodiek de metadata en inhoud van documenten uit stateninformatiesystemen naar een eigen database. Hierbij wordt gebruik gemaakt van de API's van de stateninformatiesystemen, waaronder Notubiz. Open Stateninformatie maakt het mogelijk om niet alleen op de metadata, maar ook op de inhoud van documenten te zoeken.
  
 Open Stateninformatie maakt niet alleen *gebruik* van API's, maar *publiceert* de gegevens ook weer via een API. We kunnen onze eigen applicatie bouwen op de stateninformatie van de aangesloten provincies gebruik makend van de [Open Stateninformatie API](https://github.com/ontola/ori-search/blob/master/docs.md)!
 
