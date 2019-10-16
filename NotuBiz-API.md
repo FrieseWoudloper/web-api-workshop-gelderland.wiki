@@ -91,6 +91,7 @@ Het endpoint van de Gemeente Oplossingen API van Flevoland kunnen we afleiden ui
 In tegenstelling tot de NotuBiz API van Gelderland, is de documentatie van de Gemeente Oplossingen API van Flevoland online te raadplegen.
 
 :arrow_forward: Bekijk de documentatie van de Gemeente Oplossingen API door op de URL van het endpoint te klikken.
+:arrow_forward: Probeer nu zelf met behulp van de documentatie een aantal bevragingen te doen op de Gemeente Oplossingen API van Flevoland.
 
 
 
